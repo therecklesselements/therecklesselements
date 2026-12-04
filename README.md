@@ -28,6 +28,8 @@ An original science-fiction and survival-action IP in interactive development, s
 
 **Studio development philosophy:** [HYPEROP — Master Development Philosophy v1.2](docs/development/hyperop/HYPEROP_MASTER_DEVELOPMENT_PHILOSOPHY_v1.2.md). HYPEROP is the studio's experience-first methodology for game design, production, content, interface, and technical development.
 
+**Approved game-production method:** [AIARE LEGO-to-Chisel Production Doctrine v2.0](docs/development/hyperop/AIARE_LEGO_TO_CHISEL_PRODUCTION_DOCTRINE_v2.0.md). This companion method governs vision-led chassis discovery, macro assembly, playable proof, and original-IP refinement.
+
 **Published technical documentation:** [AIARE — AI-Assisted Reverse Engineering Research Harness v1.0.0](docs/engineering/aiare/README.md). AIARE is a supporting research and verification methodology; the harness is a specification and test package, and local Codex/REA/Ghidra deployment remains unverified.
 
 This GitHub is the studio’s home for selected development work. Documentation, technical examples and project materials will be shared as they become ready for public review. Production source, internal manuscripts and proprietary assets remain private.
