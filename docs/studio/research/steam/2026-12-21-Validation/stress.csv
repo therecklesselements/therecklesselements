@@ -1,0 +1,51 @@
+group,outcome,cut,total,successes,matched_n,observed,expected,observed_pct,benchmark_pct,reference_n,reference_hits,MH_OR,CI95_lo,CI95_hi,p
+Idle and incremental,chart,other_seven_only,314,5,314,5,3.148,1.592,1.003,2463,24,1.8903,,,0.16657699118014244
+Idle and incremental,chart,named_publisher_earliest_in_file,256,4,256,4,0.908,1.562,0.355,14687,72,4.4588,,,0.015294011511021334
+Idle and incremental,chart,has_tags,141,3,141,3,0.737,2.128,0.523,10354,75,4.1325,,,0.040818432010233864
+Idle and incremental,chart,recent_selfname,213,2,213,2,0.454,0.939,0.213,8860,30,4.3939,,,0.09244705268233908
+Idle and incremental,chart,remove_ambiguous_examples,314,5,314,5,1.303,1.592,0.415,19096,134,3.8736,,,0.011951639805520452
+Bullet heaven,chart,other_seven_only,236,5,236,5,2.905,2.119,1.231,2696,33,1.8198,,,0.1689906583350189
+Bullet heaven,chart,named_publisher_earliest_in_file,203,4,203,4,0.947,1.97,0.466,15675,94,4.2793,,,0.017082093708477443
+Bullet heaven,chart,has_tags,132,5,132,5,1.281,3.788,0.971,11806,125,4.1275,,,0.009630591012987692
+Bullet heaven,chart,recent_selfname,122,1,122,1,0.393,0.82,0.322,9394,38,2.5539,,,0.33322128474610624
+Bullet heaven,chart,remove_ambiguous_examples,234,3,234,3,1.55,1.282,0.662,20711,178,1.9545,,,0.2056818477813635
+Factory automation,chart,other_seven_only,98,11,98,11,4.086,11.224,4.17,2641,42,4.3495,,,0.0014341644506660064
+Factory automation,chart,named_publisher_earliest_in_file,70,7,70,7,1.819,10.0,2.599,15559,126,5.5211,,,0.0013440254057703863
+Factory automation,chart,has_tags,69,10,69,10,2.414,14.493,3.499,11485,155,7.0578,,,5.108413938132206e-05
+Factory automation,chart,recent_selfname,44,1,44,1,0.353,2.273,0.803,9649,43,2.9939,,,0.302707996649205
+Factory automation,chart,remove_ambiguous_examples,93,6,93,6,2.493,6.452,2.68,20186,211,3.0968,,,0.03494145552170494
+Open-world survival crafting,chart,other_seven_only,145,15,145,15,6.689,10.345,4.613,2706,42,2.6515,,,0.01356916954407413
+Open-world survival crafting,chart,named_publisher_earliest_in_file,125,14,125,14,4.408,11.2,3.526,16363,149,4.4464,,,0.00010201316257491966
+Open-world survival crafting,chart,has_tags,127,15,127,15,5.812,11.811,4.577,11977,188,3.4383,,,0.0006159542763346377
+Open-world survival crafting,chart,recent_selfname,50,3,50,3,0.81,6.0,1.619,9974,50,4.326,,,0.05986967073478386
+Open-world survival crafting,chart,remove_ambiguous_examples,142,12,142,12,5.423,8.451,3.819,21067,249,2.7227,,,0.007918334351943845
+Online co-op horror,chart,other_seven_only,322,9,322,9,3.639,2.795,1.13,2746,38,2.5846,,,0.017105558836723832
+Online co-op horror,chart,named_publisher_earliest_in_file,258,4,258,4,1.628,1.55,0.631,16477,123,2.4916,,,0.08145196362345343
+Online co-op horror,chart,has_tags,265,7,265,7,2.432,2.642,0.918,12192,147,2.9376,,,0.01204437948503423
+Online co-op horror,chart,recent_selfname,143,1,143,1,0.574,0.699,0.401,9660,43,1.7611,,,0.44536995767618615
+Online co-op horror,chart,remove_ambiguous_examples,319,6,319,6,2.569,1.881,0.805,21234,223,2.3544,,,0.04558543553060224
+Idle and incremental,r100,other_seven_only,242,38,242,38,18.4,15.702,7.603,62,4,2.884,,,0.07755096171001247
+Idle and incremental,r100,named_publisher_earliest_in_file,191,25,191,25,6.505,13.089,3.406,473,25,3.7872,,,0.00010319403746006675
+Idle and incremental,r100,has_tags,78,13,78,13,2.99,16.667,3.833,223,14,4.2564,,,0.0033558259635302376
+Idle and incremental,r100,recent_selfname,195,23,195,23,3.296,11.795,1.69,461,13,6.7596,,,3.2488738797604693e-06
+Idle and incremental,r100,remove_ambiguous_examples,242,38,242,38,7.571,15.702,3.129,620,36,5.0894,,,2.6348647779873273e-08
+Bullet heaven,r100,other_seven_only,128,8,128,8,7.467,6.25,5.833,64,4,1.3086,,,0.4932832172418378
+Bullet heaven,r100,named_publisher_earliest_in_file,110,7,110,7,4.929,6.364,4.481,473,25,1.4684,,,0.2711402720906029
+Bullet heaven,r100,has_tags,38,5,38,5,2.611,13.158,6.872,231,15,2.1129,,,0.19097745190603335
+Bullet heaven,r100,recent_selfname,105,5,105,5,2.715,4.762,2.586,486,14,1.9595,,,0.16527394095202075
+Bullet heaven,r100,remove_ambiguous_examples,127,7,127,7,5.686,5.512,4.477,639,38,1.2144,,,0.40044282572852713
+Factory automation,r100,other_seven_only,31,1,29,1,1.767,3.448,6.092,51,3,0.4345,,,0.8886827458256029
+Factory automation,r100,named_publisher_earliest_in_file,20,1,19,1,0.819,5.263,4.308,342,15,1.2271,,,0.5953858401600267
+Factory automation,r100,has_tags,12,0,12,0,0.655,0.0,5.456,144,8,0.0,,,0.9999999999999999
+Factory automation,r100,recent_selfname,25,1,25,1,0.774,4.0,3.098,388,10,1.3376,,,0.5594597689858857
+Factory automation,r100,remove_ambiguous_examples,31,1,30,1,2.193,3.333,7.309,533,35,0.4537,,,0.9030491856774274
+Open-world survival crafting,r100,other_seven_only,38,10,28,5,1.033,17.857,3.69,67,4,1.7152,,,0.4985101478607971
+Open-world survival crafting,r100,named_publisher_earliest_in_file,28,6,28,6,5.768,21.429,20.599,452,26,0.7903,,,0.722314861889248
+Open-world survival crafting,r100,has_tags,31,9,31,9,4.164,29.032,13.432,202,19,2.2228,,,0.17945354977964834
+Open-world survival crafting,r100,recent_selfname,29,6,29,6,2.8,20.69,9.654,441,15,2.0309,,,0.2984847414340145
+Open-world survival crafting,r100,remove_ambiguous_examples,36,8,36,8,4.695,22.222,13.043,660,42,1.7549,,,0.24543163762170153
+Online co-op horror,r100,other_seven_only,150,22,146,21,8.167,14.384,5.594,68,4,2.9084,,,0.04187883114148542
+Online co-op horror,r100,named_publisher_earliest_in_file,116,14,116,14,4.75,12.069,4.095,504,25,3.254,,,0.002588031921827288
+Online co-op horror,r100,has_tags,99,13,99,13,6.494,13.131,6.559,248,18,2.2272,,,0.04197249002302375
+Online co-op horror,r100,recent_selfname,121,15,121,15,3.047,12.397,2.518,504,14,5.5868,,,6.161039317757966e-05
+Online co-op horror,r100,remove_ambiguous_examples,149,21,149,21,6.993,14.094,4.693,673,42,3.5368,,,0.00014775230341554986

@@ -1,0 +1,118 @@
+group,dimension,value,screened,sampled,english60,positive60,pct_positive,median60,zero60,at30,at100,at500,at30_day30,mature90,at30_day90
+Bullet heaven,band,1,136,22,1107,1058,95.6,3.0,6,7,1,1,7,22,7
+Bullet heaven,band,2,21,3,1702,1427,83.8,458,0,3,2,1,3,3,3
+Bullet heaven,quarter,2025Q1,7,4,1203,1032,85.8,3.0,1,1,1,1,1,4,1
+Bullet heaven,quarter,2025Q2,19,4,211,202,95.7,48.0,0,4,0,0,4,4,4
+Bullet heaven,quarter,2025Q3,16,3,762,735,96.5,1,1,1,1,1,1,3,1
+Bullet heaven,quarter,2025Q4,15,3,23,20,87.0,4,0,0,0,0,0,3,0
+Bullet heaven,quarter,2026Q1,21,4,561,459,81.8,45.0,0,3,1,0,3,4,3
+Bullet heaven,quarter,2026Q2,35,4,48,36,75.0,0.5,2,1,0,0,1,4,1
+Bullet heaven,quarter,2026Q3,44,3,1,1,100.0,0,2,0,0,0,0,3,0
+Colony management,band,1,69,10,196,164,83.7,3.5,5,2,0,0,2,10,2
+Colony management,band,2,35,7,212,160,75.5,3,1,1,1,0,1,7,1
+Colony management,band,3,15,1,34,29,85.3,34,0,1,0,0,1,1,1
+Colony management,quarter,2025Q1,19,2,12,12,100.0,6.0,1,0,0,0,0,2,0
+Colony management,quarter,2025Q2,16,4,162,137,84.6,36.5,1,2,0,0,2,4,2
+Colony management,quarter,2025Q3,16,2,175,124,70.9,87.5,0,1,1,0,1,2,1
+Colony management,quarter,2025Q4,13,3,29,24,82.8,14,1,0,0,0,0,3,0
+Colony management,quarter,2026Q1,16,1,1,0,0.0,1,0,0,0,0,0,1,0
+Colony management,quarter,2026Q2,28,3,63,56,88.9,22,0,1,0,0,1,3,1
+Colony management,quarter,2026Q3,11,3,0,0,,0,3,0,0,0,0,3,0
+Detective puzzles,band,1,90,17,405,365,90.1,3,3,1,1,0,1,17,1
+Detective puzzles,band,2,40,7,535,494,92.3,12,0,3,1,0,2,7,3
+Detective puzzles,band,3,2,0,0,0,,,0,0,0,0,0,0,0
+Detective puzzles,quarter,2025Q1,25,1,18,14,77.8,18,0,0,0,0,0,1,0
+Detective puzzles,quarter,2025Q2,25,4,424,405,95.5,11.0,1,1,1,0,1,4,1
+Detective puzzles,quarter,2025Q3,14,4,6,2,33.3,2.0,1,0,0,0,0,4,0
+Detective puzzles,quarter,2025Q4,18,3,37,35,94.6,3,0,1,0,0,0,3,1
+Detective puzzles,quarter,2026Q1,23,4,312,284,91.0,5.0,0,1,1,0,1,4,1
+Detective puzzles,quarter,2026Q2,17,4,33,29,87.9,6.0,1,0,0,0,0,4,0
+Detective puzzles,quarter,2026Q3,10,4,110,90,81.8,15.5,0,1,0,0,1,4,1
+Factory automation,band,1,37,14,304,230,75.7,5.0,3,3,1,0,3,14,3
+Factory automation,band,2,21,9,2578,2446,94.9,24,0,4,2,2,3,9,4
+Factory automation,band,3,3,1,37,34,91.9,37,0,1,0,0,1,1,1
+Factory automation,quarter,2025Q1,4,4,11,9,81.8,1.5,1,0,0,0,0,4,0
+Factory automation,quarter,2025Q2,9,4,789,725,91.9,11.5,0,1,1,1,1,4,1
+Factory automation,quarter,2025Q3,5,3,54,48,88.9,2,1,1,0,0,1,3,1
+Factory automation,quarter,2025Q4,7,4,1776,1706,96.1,44.0,0,2,1,1,2,4,2
+Factory automation,quarter,2026Q1,5,2,206,150,72.8,103.0,0,2,1,0,2,2,2
+Factory automation,quarter,2026Q2,13,3,32,28,87.5,1,1,1,0,0,0,3,1
+Factory automation,quarter,2026Q3,18,4,51,44,86.3,6.5,0,1,0,0,1,4,1
+Farming simulation,band,1,65,15,603,549,91.0,4,3,2,1,0,2,14,3
+Farming simulation,band,2,37,6,331,307,92.7,21.5,0,3,1,0,3,6,3
+Farming simulation,band,3,3,0,0,0,,,0,0,0,0,0,0,0
+Farming simulation,quarter,2025Q1,19,2,451,424,94.0,225.5,1,1,1,0,1,2,1
+Farming simulation,quarter,2025Q2,21,3,54,44,81.5,19,0,1,0,0,1,3,1
+Farming simulation,quarter,2025Q3,13,4,84,65,77.4,13.0,0,1,0,0,1,4,1
+Farming simulation,quarter,2025Q4,15,3,6,5,83.3,2,0,0,0,0,0,3,0
+Farming simulation,quarter,2026Q1,14,3,273,260,95.2,28,1,1,1,0,1,3,2
+Farming simulation,quarter,2026Q2,14,3,26,21,80.8,4,0,0,0,0,0,3,0
+Farming simulation,quarter,2026Q3,9,3,40,37,92.5,4,1,1,0,0,1,2,1
+First-person psychological horror,band,1,257,23,1029,905,87.9,9,5,6,2,1,5,23,7
+First-person psychological horror,band,2,25,2,11,7,63.6,5.5,1,0,0,0,0,2,0
+First-person psychological horror,band,3,5,1,426,382,89.7,426,0,1,1,0,1,1,1
+First-person psychological horror,quarter,2025Q1,60,4,475,428,90.1,24.5,1,2,1,0,2,4,2
+First-person psychological horror,quarter,2025Q2,51,3,49,46,93.9,15,0,0,0,0,0,3,1
+First-person psychological horror,quarter,2025Q3,27,4,735,644,87.6,52.0,0,3,1,1,2,4,3
+First-person psychological horror,quarter,2025Q4,45,4,63,49,77.8,7.5,0,1,0,0,1,4,1
+First-person psychological horror,quarter,2026Q1,36,4,33,26,78.8,6.0,1,0,0,0,0,4,0
+First-person psychological horror,quarter,2026Q2,37,4,4,3,75.0,0.5,2,0,0,0,0,4,0
+First-person psychological horror,quarter,2026Q3,31,3,107,98,91.6,0,2,1,1,0,1,3,1
+Idle and incremental,band,1,271,25,1859,1657,89.1,15,1,10,5,0,9,23,9
+Idle and incremental,band,2,9,1,1,1,100.0,1,0,0,0,0,0,1,0
+Idle and incremental,quarter,2025Q1,6,4,482,444,92.1,22.5,0,2,1,0,1,4,2
+Idle and incremental,quarter,2025Q2,24,4,429,376,87.6,93.5,0,3,2,0,3,4,3
+Idle and incremental,quarter,2025Q3,26,4,7,6,85.7,1.5,1,0,0,0,0,4,0
+Idle and incremental,quarter,2025Q4,27,3,35,17,48.6,5,0,0,0,0,0,3,0
+Idle and incremental,quarter,2026Q1,43,4,51,49,96.1,5.0,0,1,0,0,1,4,1
+Idle and incremental,quarter,2026Q2,51,4,790,705,89.2,193.0,0,3,2,0,3,4,3
+Idle and incremental,quarter,2026Q3,103,3,66,61,92.4,17,0,1,0,0,1,1,0
+Online co-op horror,band,1,158,21,970,736,75.9,10,3,6,3,0,5,21,7
+Online co-op horror,band,2,26,3,171,142,83.0,70,0,2,0,0,2,3,2
+Online co-op horror,band,3,4,1,0,0,,0,1,0,0,0,0,1,0
+Online co-op horror,quarter,2025Q1,23,4,91,64,70.3,9.0,0,1,0,0,1,4,1
+Online co-op horror,quarter,2025Q2,33,4,156,127,81.4,24.0,1,1,1,0,1,4,2
+Online co-op horror,quarter,2025Q3,23,3,124,97,78.2,55,0,2,0,0,1,3,2
+Online co-op horror,quarter,2025Q4,35,4,103,96,93.2,2.5,1,1,0,0,1,4,1
+Online co-op horror,quarter,2026Q1,20,3,8,5,62.5,1,1,0,0,0,0,3,0
+Online co-op horror,quarter,2026Q2,24,4,174,130,74.7,31.5,0,2,1,0,2,4,2
+Online co-op horror,quarter,2026Q3,30,3,485,359,74.0,16,1,1,1,0,1,3,1
+Open-world survival crafting,band,1,19,8,18,5,27.8,1.0,2,0,0,0,0,8,0
+Open-world survival crafting,band,2,41,15,4844,3995,82.5,7,3,6,3,1,6,15,6
+Open-world survival crafting,band,3,6,2,642,522,81.3,321.0,0,2,2,0,2,2,2
+Open-world survival crafting,quarter,2025Q1,9,3,241,217,90.0,8,0,1,1,0,1,3,1
+Open-world survival crafting,quarter,2025Q2,13,3,66,57,86.4,3,1,1,0,0,1,3,1
+Open-world survival crafting,quarter,2025Q3,14,4,608,456,75.0,94.5,0,2,2,0,2,4,2
+Open-world survival crafting,quarter,2025Q4,5,3,4333,3628,83.7,2,1,1,1,1,1,3,1
+Open-world survival crafting,quarter,2026Q1,11,4,46,30,65.2,2.0,1,1,0,0,1,4,1
+Open-world survival crafting,quarter,2026Q2,7,4,84,64,76.2,3.0,1,1,0,0,1,4,1
+Open-world survival crafting,quarter,2026Q3,7,4,126,70,55.6,3.0,1,1,1,0,1,4,1
+Precision platforming,band,1,168,21,107,101,94.4,2,4,0,0,0,0,21,0
+Precision platforming,band,2,40,6,125,121,96.8,13.5,0,2,0,0,2,5,1
+Precision platforming,quarter,2025Q1,47,4,54,54,100.0,16.0,0,0,0,0,0,4,0
+Precision platforming,quarter,2025Q2,42,3,22,22,100.0,7,0,0,0,0,0,3,0
+Precision platforming,quarter,2025Q3,26,4,55,54,98.2,2.0,0,1,0,0,1,4,1
+Precision platforming,quarter,2025Q4,27,4,18,14,77.8,0.5,2,0,0,0,0,4,0
+Precision platforming,quarter,2026Q1,30,4,18,17,94.4,1.5,1,0,0,0,0,4,0
+Precision platforming,quarter,2026Q2,22,4,14,13,92.9,3.5,0,0,0,0,0,4,0
+Precision platforming,quarter,2026Q3,14,4,51,48,94.1,2.5,1,1,0,0,1,3,0
+Roguelike deckbuilding,band,1,219,15,85,75,88.2,2,3,0,0,0,0,15,0
+Roguelike deckbuilding,band,2,113,8,181,167,92.3,8.5,1,3,0,0,3,8,3
+Roguelike deckbuilding,band,3,6,1,1290,1279,99.1,1290,0,1,1,1,1,1,1
+Roguelike deckbuilding,quarter,2025Q1,24,4,104,94,90.4,9.0,0,1,0,0,1,4,1
+Roguelike deckbuilding,quarter,2025Q2,47,3,1303,1292,99.2,13,1,1,1,1,1,3,1
+Roguelike deckbuilding,quarter,2025Q3,37,4,20,17,85.0,3.5,0,0,0,0,0,4,0
+Roguelike deckbuilding,quarter,2025Q4,38,3,52,46,88.5,15,0,1,0,0,1,3,1
+Roguelike deckbuilding,quarter,2026Q1,61,3,46,42,91.3,5,0,1,0,0,1,3,1
+Roguelike deckbuilding,quarter,2026Q2,64,4,27,26,96.3,2.0,1,0,0,0,0,4,0
+Roguelike deckbuilding,quarter,2026Q3,67,3,4,4,100.0,0,2,0,0,0,0,3,0
+Tower defense,band,1,234,21,69,59,85.5,2,6,0,0,0,0,21,0
+Tower defense,band,2,57,6,1068,789,73.9,6.5,3,2,2,1,2,6,2
+Tower defense,band,3,1,0,0,0,,,0,0,0,0,0,0,0
+Tower defense,quarter,2025Q1,34,4,204,165,80.9,6.0,0,1,1,0,1,4,1
+Tower defense,quarter,2025Q2,40,3,15,15,100.0,2,1,0,0,0,0,3,0
+Tower defense,quarter,2025Q3,34,4,12,10,83.3,2.5,1,0,0,0,0,4,0
+Tower defense,quarter,2025Q4,38,4,6,4,66.7,1.0,1,0,0,0,0,4,0
+Tower defense,quarter,2026Q1,44,4,884,642,72.6,9.5,1,1,1,1,1,4,1
+Tower defense,quarter,2026Q2,50,4,5,5,100.0,0.0,3,0,0,0,0,4,0
+Tower defense,quarter,2026Q3,52,4,11,7,63.6,1.5,2,0,0,0,0,4,0

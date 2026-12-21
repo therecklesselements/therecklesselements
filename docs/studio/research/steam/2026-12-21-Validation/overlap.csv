@@ -1,0 +1,36 @@
+group,low,high,n,charted,us
+Idle and incremental,0,29,165,0,0
+Idle and incremental,30,99,39,0,0
+Idle and incremental,100,499,28,0,0
+Idle and incremental,500,,10,3,1
+Idle and incremental,100,,38,3,1
+Bullet heaven,0,29,107,0,0
+Bullet heaven,30,99,13,0,0
+Bullet heaven,100,499,6,0,0
+Bullet heaven,500,,2,2,2
+Bullet heaven,100,,8,2,2
+Factory automation,0,29,26,0,0
+Factory automation,30,99,4,0,0
+Factory automation,100,499,1,0,0
+Factory automation,500,,0,0,0
+Factory automation,100,,1,0,0
+Open-world survival crafting,0,29,21,0,0
+Open-world survival crafting,30,99,7,0,0
+Open-world survival crafting,100,499,6,1,1
+Open-world survival crafting,500,,4,3,3
+Open-world survival crafting,100,,10,4,4
+Online co-op horror,0,29,113,0,0
+Online co-op horror,30,99,15,0,0
+Online co-op horror,100,499,16,0,0
+Online co-op horror,500,,6,3,3
+Online co-op horror,100,,22,3,3
+Other indie,0,29,577,0,0
+Other indie,30,99,64,0,0
+Other indie,100,499,32,0,0
+Other indie,500,,17,11,8
+Other indie,100,,49,11,8
+All,0,29,1009,0,0
+All,30,99,142,0,0
+All,100,499,89,1,1
+All,500,,39,22,17
+All,100,,128,23,18

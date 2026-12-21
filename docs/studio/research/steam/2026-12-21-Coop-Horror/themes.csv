@@ -1,0 +1,155 @@
+group,theme,comments,out_of,games,out_of_games,note_ids
+chart,access-,1,41,1,7,16
+chart,clarity+,2,41,2,7,0 34
+chart,clarity-,2,41,2,7,20 29
+chart,distinct+,0,41,0,7,
+chart,distinct-,3,41,2,7,5 27 28
+chart,enemy+,1,41,1,7,24
+chart,enemy-,3,41,2,7,21 33 34
+chart,fair+,0,41,0,7,
+chart,fair-,1,41,1,7,16
+chart,fear+,7,41,6,7,2 6 12 13 20 30 38
+chart,fear-,2,41,2,7,33 40
+chart,humor+,9,41,3,7,6 7 8 12 13 14 15 18 20
+chart,other,5,41,3,7,10 11 31 36 41
+chart,pace-,2,41,2,7,4 29
+chart,social+,10,41,7,7,0 6 7 8 15 19 20 25 32 37
+chart,tech-,10,41,7,7,3 9 15 17 22 28 30 33 35 39
+chart,value+,1,41,1,7,37
+chart,value-,3,41,3,7,23 27 40
+chart,variety+,1,41,1,7,1
+chart,variety-,2,41,2,7,12 30
+chart,voice+,1,41,1,7,21
+chart,voice-,1,41,1,7,1
+higher,access-,2,24,2,4,76 83
+higher,clarity+,0,24,0,4,
+higher,clarity-,0,24,0,4,
+higher,distinct+,4,24,1,4,72 73 74 76
+higher,distinct-,1,24,1,4,59
+higher,enemy+,1,24,1,4,78
+higher,enemy-,1,24,1,4,82
+higher,fair+,1,24,1,4,56
+higher,fair-,3,24,2,4,82 87 88
+higher,fear+,2,24,1,4,55 56
+higher,fear-,2,24,2,4,75 82
+higher,humor+,2,24,1,4,55 56
+higher,other,1,24,1,4,85
+higher,pace-,0,24,0,4,
+higher,social+,4,24,3,4,55 57 73 84
+higher,tech-,3,24,3,4,58 77 83
+higher,value+,2,24,2,4,79 86
+higher,value-,1,24,1,4,57
+higher,variety+,0,24,0,4,
+higher,variety-,3,24,3,4,54 81 89
+higher,voice+,1,24,1,4,56
+higher,voice-,2,24,2,4,55 80
+middle,access-,3,18,3,3,60 70 90
+middle,clarity+,0,18,0,3,
+middle,clarity-,2,18,1,3,63 64
+middle,distinct+,0,18,0,3,
+middle,distinct-,1,18,1,3,65
+middle,enemy+,2,18,1,3,90 91
+middle,enemy-,2,18,2,3,65 93
+middle,fair+,0,18,0,3,
+middle,fair-,1,18,1,3,93
+middle,fear+,1,18,1,3,61
+middle,fear-,0,18,0,3,
+middle,humor+,0,18,0,3,
+middle,other,4,18,1,3,67 68 69 71
+middle,pace-,0,18,0,3,
+middle,social+,2,18,2,3,62 90
+middle,tech-,3,18,2,3,60 94 95
+middle,value+,0,18,0,3,
+middle,value-,0,18,0,3,
+middle,variety+,2,18,2,3,61 66
+middle,variety-,1,18,1,3,92
+middle,voice+,0,18,0,3,
+middle,voice-,1,18,1,3,94
+low,access-,2,42,1,7,135 136
+low,clarity+,0,42,0,7,
+low,clarity-,2,42,2,7,131 132
+low,distinct+,3,42,2,7,96 97 127
+low,distinct-,1,42,1,7,101
+low,enemy+,0,42,0,7,
+low,enemy-,4,42,3,7,112 117 119 131
+low,fair+,0,42,0,7,
+low,fair-,3,42,3,7,97 123 134
+low,fear+,7,42,5,7,98 104 107 110 115 132 133
+low,fear-,2,42,1,7,127 131
+low,humor+,0,42,0,7,
+low,other,2,42,2,7,100 108
+low,pace-,3,42,3,7,112 123 130
+low,social+,8,42,6,7,102 103 110 116 120 121 126 132
+low,tech-,18,42,7,7,99 105 106 107 109 111 113 114 117 118 119 125 129 131 134 135 136 137
+low,value+,3,42,3,7,103 114 122
+low,value-,2,42,2,7,124 129
+low,variety+,0,42,0,7,
+low,variety-,5,42,3,7,112 122 124 127 128
+low,voice+,0,42,0,7,
+low,voice-,2,42,2,7,125 135
+small,access-,1,9,1,2,144
+small,clarity+,0,9,0,2,
+small,clarity-,0,9,0,2,
+small,distinct+,1,9,1,2,139
+small,distinct-,1,9,1,2,143
+small,enemy+,0,9,0,2,
+small,enemy-,0,9,0,2,
+small,fair+,0,9,0,2,
+small,fair-,1,9,1,2,144
+small,fear+,1,9,1,2,142
+small,fear-,0,9,0,2,
+small,humor+,0,9,0,2,
+small,other,2,9,2,2,140 146
+small,pace-,1,9,1,2,145
+small,social+,0,9,0,2,
+small,tech-,3,9,1,2,141 143 144
+small,value+,0,9,0,2,
+small,value-,0,9,0,2,
+small,variety+,0,9,0,2,
+small,variety-,2,9,2,2,138 145
+small,voice+,0,9,0,2,
+small,voice-,0,9,0,2,
+external,access-,5,12,2,2,44 46 47 51 53
+external,clarity+,0,12,0,2,
+external,clarity-,1,12,1,2,51
+external,distinct+,0,12,0,2,
+external,distinct-,0,12,0,2,
+external,enemy+,0,12,0,2,
+external,enemy-,0,12,0,2,
+external,fair+,0,12,0,2,
+external,fair-,1,12,1,2,47
+external,fear+,0,12,0,2,
+external,fear-,0,12,0,2,
+external,humor+,1,12,1,2,45
+external,other,2,12,2,2,42 52
+external,pace-,0,12,0,2,
+external,social+,4,12,2,2,43 45 48 49
+external,tech-,2,12,2,2,45 53
+external,value+,0,12,0,2,
+external,value-,0,12,0,2,
+external,variety+,0,12,0,2,
+external,variety-,1,12,1,2,50
+external,voice+,0,12,0,2,
+external,voice-,0,12,0,2,
+all,access-,14,146,10,25,16 44 46 47 51 53 60 70 76 83 90 135 136 144
+all,clarity+,2,146,2,25,0 34
+all,clarity-,7,146,6,25,20 29 51 63 64 131 132
+all,distinct+,8,146,4,25,72 73 74 76 96 97 127 139
+all,distinct-,7,146,6,25,5 27 28 59 65 101 143
+all,enemy+,4,146,3,25,24 78 90 91
+all,enemy-,10,146,8,25,21 33 34 65 82 93 112 117 119 131
+all,fair+,1,146,1,25,56
+all,fair-,10,146,9,25,16 47 82 87 88 93 97 123 134 144
+all,fear+,18,146,14,25,2 6 12 13 20 30 38 55 56 61 98 104 107 110 115 132 133 142
+all,fear-,6,146,5,25,33 40 75 82 127 131
+all,humor+,12,146,5,25,6 7 8 12 13 14 15 18 20 45 55 56
+all,other,16,146,11,25,10 11 31 36 41 42 52 67 68 69 71 85 100 108 140 146
+all,pace-,6,146,6,25,4 29 112 123 130 145
+all,social+,28,146,20,25,0 6 7 8 15 19 20 25 32 37 43 45 48 49 55 57 62 73 84 90 102 103 110 116 120 121 126 132
+all,tech-,39,146,22,25,3 9 15 17 22 28 30 33 35 39 45 53 58 60 77 83 94 95 99 105 106 107 109 111 113 114 117 118 119 125 129 131 134 135 136 137 141 143 144
+all,value+,6,146,6,25,37 79 86 103 114 122
+all,value-,6,146,6,25,23 27 40 57 124 129
+all,variety+,3,146,3,25,1 61 66
+all,variety-,14,146,12,25,12 30 50 54 81 89 92 112 122 124 127 128 138 145
+all,voice+,2,146,2,25,21 56
+all,voice-,6,146,6,25,1 55 80 94 125 135

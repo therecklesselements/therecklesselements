@@ -1,0 +1,19 @@
+group,week,n,chart,median_later,later30,later100
+all-tag,0-2,170,0,0.0,0,0
+all-tag,3-9,73,0,3,3,0
+all-tag,10-29,56,0,9.0,5,0
+all-tag,30+,81,16,73,64,30
+all-tag,under 10,243,0,1,3,0
+all-tag,10+,137,16,30,69,30
+focused,0-2,48,0,0.0,0,0
+focused,3-9,19,0,5,2,0
+focused,10-29,16,0,8.5,1,0
+focused,30+,28,9,65.0,22,12
+focused,under 10,67,0,1,2,0
+focused,10+,44,9,31.5,23,12
+recent focused,0-2,33,0,0,0,0
+recent focused,3-9,16,0,4.0,1,0
+recent focused,10-29,10,0,12.0,1,0
+recent focused,30+,14,3,50.0,11,3
+recent focused,under 10,49,0,1,1,0
+recent focused,10+,24,3,29.5,12,3

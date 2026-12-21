@@ -1,0 +1,13 @@
+outcome,group,n,hits,aux1,aux2,aux3,zero,median,reviews,distinct_publishers
+chart,Idle and incremental,314,5,4,3,2,,,,5
+chart,Bullet heaven,236,5,5,5,3,,,,5
+chart,Factory automation,98,11,6,6,3,,,,10
+chart,Open-world survival crafting,145,15,15,15,8,,,,15
+chart,Online co-op horror,322,9,9,9,6,,,,9
+chart,Other indie,22072,308,230,227,123,,,,239
+r100,Idle and incremental,242,38,77,10,57,27,9.0,28942,37
+r100,Bullet heaven,128,8,21,2,15,39,2.0,32299,8
+r100,Factory automation,31,1,5,0,3,6,4,461,1
+r100,Open-world survival crafting,38,10,17,4,11,0,26.0,10582,10
+r100,Online co-op horror,150,22,37,6,22,25,3.5,13820,22
+r100,Other indie,690,49,113,17,94,190,2.0,199302,49

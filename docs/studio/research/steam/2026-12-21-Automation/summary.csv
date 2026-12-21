@@ -1,0 +1,45 @@
+group,n,charted,US,median,zero,under10,over100,over500,positive80_100,reviews
+automation all,380,16,8,7.0,64,208,56,13,41,34586
+automation 2023-24,101,9,4,18,10,42,22,5,17,15330
+automation 2025+,279,7,4,5,54,166,34,8,24,19256
+automation charted,16,16,8,756.5,0,0,16,10,13,20378
+automation missed,364,0,0,6.0,64,208,40,3,28,14208
+automation low,208,0,0,1.0,64,208,0,0,0,461
+automation middle,116,0,0,24.0,0,0,0,0,0,3950
+automation high,56,16,8,224.5,0,0,56,13,41,30175
+automation low price,280,2,1,4.0,54,178,32,5,23,15312
+automation mid price,91,11,5,23,10,29,20,6,14,11895
+automation high price,9,3,2,98,0,1,4,2,4,7379
+production all,87,8,4,9,12,44,16,5,12,12810
+production 2023-24,30,6,2,44.5,1,10,10,3,7,8501
+production 2025+,57,2,2,6,11,34,6,2,5,4309
+production charted,8,8,4,517.5,0,0,8,4,7,9406
+production missed,79,0,0,8,12,44,8,1,5,3404
+production low,44,0,0,1.0,12,44,0,0,0,99
+production middle,27,0,0,39,0,0,0,0,0,1272
+production high,16,8,4,313.5,0,0,16,5,12,11439
+production low price,48,0,0,2.0,10,34,3,1,2,1793
+production mid price,31,6,3,50,2,9,10,3,7,5683
+production high price,8,2,1,98.0,0,1,3,1,3,5334
+routing all,31,3,0,8,3,17,7,2,5,2456
+routing 2023-24,11,2,0,11,1,5,3,1,2,1072
+routing 2025+,20,1,0,6.0,2,12,4,1,3,1384
+routing charted,3,3,0,570,0,0,3,2,3,1654
+routing missed,28,0,0,4.0,3,17,4,0,2,802
+routing low,17,0,0,1,3,17,0,0,0,41
+routing middle,7,0,0,16,0,0,0,0,0,146
+routing high,7,3,0,206,0,0,7,2,5,2269
+routing low price,18,0,0,2.0,3,14,1,0,1,291
+routing mid price,12,2,0,33.0,0,3,5,2,3,1845
+routing high price,1,1,0,320,0,0,1,0,1,320
+focused all,111,9,4,8,14,59,18,6,13,13892
+focused 2023-24,38,6,2,17.5,2,15,10,3,7,8555
+focused 2025+,73,3,2,6,12,44,8,3,6,5337
+focused charted,9,9,4,570,0,0,9,5,8,10170
+focused missed,102,0,0,6.5,14,59,9,1,5,3722
+focused low,59,0,0,1,14,59,0,0,0,139
+focused middle,34,0,0,32.5,0,0,0,0,0,1418
+focused high,18,9,4,313.5,0,0,18,6,13,12335
+focused low price,63,0,0,2,12,46,3,1,2,1877
+focused mid price,40,7,3,32.5,2,12,12,4,8,6681
+focused high price,8,2,1,98.0,0,1,3,1,3,5334

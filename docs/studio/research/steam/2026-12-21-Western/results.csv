@@ -1,0 +1,268 @@
+group,cut,screened,n,zero,median,at30,pct30,lo30,hi30,at100,at500,at30_and80,early30,mature90,late30,quarters30,publishers30
+Bullet heaven,Full,157,25,6,4,10,40.0,23.4,59.3,3,2,8,10,25,10,5,10
+Bullet heaven,Drop largest,157,24,6,4.0,9,37.5,21.2,57.3,2,1,7,9,24,9,4,9
+Bullet heaven,Narrow,157,25,6,4,10,40.0,23.4,59.3,3,2,8,10,25,10,5,10
+Bullet heaven,AI recorded,157,5,4,0,0,0.0,-0.0,43.4,0,0,0,0,5,0,0,0
+Bullet heaven,No disclosure recorded,157,20,2,28.0,10,50.0,29.9,70.1,3,2,8,10,20,10,5,10
+Bullet heaven,Same publisher name,157,17,6,2,6,35.3,17.3,58.7,0,0,5,6,17,6,3,6
+Bullet heaven,Early access,157,9,3,47,6,66.7,35.4,87.9,1,1,5,6,9,6,4,6
+Bullet heaven,Full launch,157,16,3,3.0,4,25.0,10.2,49.5,2,1,3,4,16,4,3,4
+Bullet heaven,English majority,157,13,0,39,7,53.8,29.1,76.8,0,0,6,7,13,7,3,7
+Bullet heaven,quarter 2025Q1,157,4,1,3.0,1,25.0,4.6,69.9,1,1,1,1,4,1,1,1
+Bullet heaven,quarter 2025Q2,157,4,0,48.0,4,100.0,51.0,100.0,0,0,4,4,4,4,1,4
+Bullet heaven,quarter 2025Q3,157,3,1,1,1,33.3,6.1,79.2,1,1,1,1,3,1,1,1
+Bullet heaven,quarter 2025Q4,157,3,0,4,0,0.0,0.0,56.2,0,0,0,0,3,0,0,0
+Bullet heaven,quarter 2026Q1,157,4,0,45.0,3,75.0,30.1,95.4,1,0,2,3,4,3,1,3
+Bullet heaven,quarter 2026Q2,157,4,2,0.5,1,25.0,4.6,69.9,0,0,0,1,4,1,1,1
+Bullet heaven,quarter 2026Q3,157,3,2,0,0,0.0,0.0,56.2,0,0,0,0,3,0,0,0
+Bullet heaven,band 1,157,22,6,3.0,7,31.8,16.4,52.7,1,1,7,7,22,7,3,7
+Bullet heaven,band 2,157,3,0,458,3,100.0,43.8,100.0,2,1,1,3,3,3,3,3
+Bullet heaven,2025,157,14,2,10.5,6,42.9,21.4,67.4,2,2,6,6,14,6,3,6
+Bullet heaven,2026,157,11,4,1,4,36.4,15.2,64.6,1,0,2,4,11,4,2,4
+Colony management,Full,119,18,6,5.0,4,22.2,9.0,45.2,1,0,2,4,18,4,3,4
+Colony management,Drop largest,119,17,6,3,3,17.6,6.2,41.0,0,0,2,3,17,3,2,3
+Colony management,Narrow,119,8,2,9.0,2,25.0,7.1,59.1,1,0,1,2,8,2,2,2
+Colony management,AI recorded,119,3,2,0,0,0.0,0.0,56.2,0,0,0,0,3,0,0,0
+Colony management,No disclosure recorded,119,15,4,7,4,26.7,10.9,52.0,1,0,2,4,15,4,3,4
+Colony management,Same publisher name,119,14,5,2.5,3,21.4,7.6,47.6,1,0,2,3,14,3,3,3
+Colony management,Early access,119,7,3,7,2,28.6,8.2,64.1,1,0,1,2,7,2,2,2
+Colony management,Full launch,119,11,3,3,2,18.2,5.1,47.7,0,0,1,2,11,2,1,2
+Colony management,English majority,119,9,0,15,3,33.3,12.1,64.6,1,0,2,3,9,3,3,3
+Colony management,quarter 2025Q1,119,2,1,6.0,0,0.0,0.0,65.8,0,0,0,0,2,0,0,0
+Colony management,quarter 2025Q2,119,4,1,36.5,2,50.0,15.0,85.0,0,0,1,2,4,2,1,2
+Colony management,quarter 2025Q3,119,2,0,87.5,1,50.0,9.5,90.5,1,0,0,1,2,1,1,1
+Colony management,quarter 2025Q4,119,3,1,14,0,0.0,0.0,56.2,0,0,0,0,3,0,0,0
+Colony management,quarter 2026Q1,119,1,0,1,0,0.0,0.0,79.3,0,0,0,0,1,0,0,0
+Colony management,quarter 2026Q2,119,3,0,22,1,33.3,6.1,79.2,0,0,1,1,3,1,1,1
+Colony management,quarter 2026Q3,119,3,3,0,0,0.0,0.0,56.2,0,0,0,0,3,0,0,0
+Colony management,band 1,119,10,5,3.5,2,20.0,5.7,51.0,0,0,1,2,10,2,1,2
+Colony management,band 2,119,7,1,3,1,14.3,2.6,51.3,1,0,0,1,7,1,1,1
+Colony management,band 3,119,1,0,34,1,100.0,20.7,100.0,0,0,1,1,1,1,1,1
+Colony management,2025,119,11,3,12,3,27.3,9.7,56.6,1,0,1,3,11,3,2,3
+Colony management,2026,119,7,3,1,1,14.3,2.6,51.3,0,0,1,1,7,1,1,1
+Detective puzzles,Full,132,24,3,3.5,4,16.7,6.7,35.9,2,0,4,3,24,4,4,4
+Detective puzzles,Drop largest,132,23,3,3,3,13.0,4.5,32.1,1,0,3,2,23,3,3,3
+Detective puzzles,Narrow,132,22,3,3.5,4,18.2,7.3,38.5,2,0,4,3,22,4,4,4
+Detective puzzles,AI recorded,132,9,1,3,1,11.1,2.0,43.5,0,0,1,1,9,1,1,1
+Detective puzzles,No disclosure recorded,132,15,2,7,3,20.0,7.0,45.2,2,0,3,2,15,3,3,3
+Detective puzzles,Same publisher name,132,20,3,3.5,3,15.0,5.2,36.0,1,0,3,2,20,3,3,3
+Detective puzzles,Early access,132,3,0,3,1,33.3,6.1,79.2,0,0,1,1,3,1,1,1
+Detective puzzles,Full launch,132,21,3,4,3,14.3,5.0,34.6,2,0,3,2,21,3,3,3
+Detective puzzles,English majority,132,15,0,12,3,20.0,7.0,45.2,2,0,3,2,15,3,3,3
+Detective puzzles,quarter 2025Q1,132,1,0,18,0,0.0,0.0,79.3,0,0,0,0,1,0,0,0
+Detective puzzles,quarter 2025Q2,132,4,1,11.0,1,25.0,4.6,69.9,1,0,1,1,4,1,1,1
+Detective puzzles,quarter 2025Q3,132,4,1,2.0,0,0.0,0.0,49.0,0,0,0,0,4,0,0,0
+Detective puzzles,quarter 2025Q4,132,3,0,3,1,33.3,6.1,79.2,0,0,1,0,3,1,1,1
+Detective puzzles,quarter 2026Q1,132,4,0,5.0,1,25.0,4.6,69.9,1,0,1,1,4,1,1,1
+Detective puzzles,quarter 2026Q2,132,4,1,6.0,0,0.0,0.0,49.0,0,0,0,0,4,0,0,0
+Detective puzzles,quarter 2026Q3,132,4,0,15.5,1,25.0,4.6,69.9,0,0,1,1,4,1,1,1
+Detective puzzles,band 1,132,17,3,3,1,5.9,1.0,27.0,1,0,1,1,17,1,1,1
+Detective puzzles,band 2,132,7,0,12,3,42.9,15.8,75.0,1,0,3,2,7,3,3,3
+Detective puzzles,2025,132,12,2,2.5,2,16.7,4.7,44.8,1,0,2,1,12,2,2,2
+Detective puzzles,2026,132,12,1,8.5,2,16.7,4.7,44.8,1,0,2,2,12,2,2,2
+Factory automation,Full,61,24,3,8.0,8,33.3,18.0,53.3,3,2,6,7,24,8,6,8
+Factory automation,Drop largest,61,23,3,8,7,30.4,15.6,50.9,2,1,5,6,23,7,6,7
+Factory automation,Narrow,61,19,3,8,6,31.6,15.4,54.0,1,1,5,5,19,6,5,6
+Factory automation,AI recorded,61,5,2,1,1,20.0,3.6,62.4,0,0,1,1,5,1,1,1
+Factory automation,No disclosure recorded,61,19,1,8,7,36.8,19.1,59.0,3,2,5,6,19,7,6,7
+Factory automation,Same publisher name,61,19,3,3,4,21.1,8.5,43.3,1,1,4,3,19,4,4,4
+Factory automation,Early access,61,12,3,5.5,4,33.3,13.8,60.9,1,1,3,3,12,4,4,4
+Factory automation,Full launch,61,12,0,9.0,4,33.3,13.8,60.9,2,1,3,4,12,4,4,4
+Factory automation,English majority,61,17,0,10,6,35.3,17.3,58.7,3,2,5,5,17,6,6,6
+Factory automation,quarter 2025Q1,61,4,1,1.5,0,0.0,0.0,49.0,0,0,0,0,4,0,0,0
+Factory automation,quarter 2025Q2,61,4,0,11.5,1,25.0,4.6,69.9,1,1,1,1,4,1,1,1
+Factory automation,quarter 2025Q3,61,3,1,2,1,33.3,6.1,79.2,0,0,1,1,3,1,1,1
+Factory automation,quarter 2025Q4,61,4,0,44.0,2,50.0,15.0,85.0,1,1,2,2,4,2,1,2
+Factory automation,quarter 2026Q1,61,2,0,103.0,2,100.0,34.2,100.0,1,0,0,2,2,2,1,2
+Factory automation,quarter 2026Q2,61,3,1,1,1,33.3,6.1,79.2,0,0,1,0,3,1,1,1
+Factory automation,quarter 2026Q3,61,4,0,6.5,1,25.0,4.6,69.9,0,0,1,1,4,1,1,1
+Factory automation,band 1,61,14,3,5.0,3,21.4,7.6,47.6,1,0,1,3,14,3,2,3
+Factory automation,band 2,61,9,0,24,4,44.4,18.9,73.3,2,2,4,3,9,4,3,4
+Factory automation,band 3,61,1,0,37,1,100.0,20.7,100.0,0,0,1,1,1,1,1,1
+Factory automation,2025,61,15,2,8,4,26.7,10.9,52.0,2,2,4,4,15,4,3,4
+Factory automation,2026,61,9,1,10,4,44.4,18.9,73.3,1,0,2,3,9,4,3,4
+Farming simulation,Full,105,21,3,6,5,23.8,10.6,45.1,2,0,5,5,20,6,5,5
+Farming simulation,Drop largest,105,20,3,5.0,4,20.0,8.1,41.6,1,0,4,4,19,5,4,4
+Farming simulation,Narrow,105,14,2,5.0,3,21.4,7.6,47.6,1,0,3,3,14,4,3,3
+Farming simulation,AI recorded,105,7,1,4,0,0.0,0.0,35.4,0,0,0,0,6,1,0,0
+Farming simulation,No disclosure recorded,105,14,2,7.5,5,35.7,16.3,61.2,2,0,5,5,14,5,5,5
+Farming simulation,Same publisher name,105,10,1,3.0,0,0.0,-0.0,27.8,0,0,0,0,9,0,0,0
+Farming simulation,Early access,105,8,1,4.5,0,0.0,0.0,32.4,0,0,0,0,8,1,0,0
+Farming simulation,Full launch,105,13,2,17,5,38.5,17.7,64.5,2,0,5,5,12,5,5,5
+Farming simulation,English majority,105,10,0,18.0,2,20.0,5.7,51.0,0,0,2,2,10,3,2,2
+Farming simulation,quarter 2025Q1,105,2,1,225.5,1,50.0,9.5,90.5,1,0,1,1,2,1,1,1
+Farming simulation,quarter 2025Q2,105,3,0,19,1,33.3,6.1,79.2,0,0,1,1,3,1,1,1
+Farming simulation,quarter 2025Q3,105,4,0,13.0,1,25.0,4.6,69.9,0,0,1,1,4,1,1,1
+Farming simulation,quarter 2025Q4,105,3,0,2,0,0.0,0.0,56.2,0,0,0,0,3,0,0,0
+Farming simulation,quarter 2026Q1,105,3,1,28,1,33.3,6.1,79.2,1,0,1,1,3,2,1,1
+Farming simulation,quarter 2026Q2,105,3,0,4,0,0.0,0.0,56.2,0,0,0,0,3,0,0,0
+Farming simulation,quarter 2026Q3,105,3,1,4,1,33.3,6.1,79.2,0,0,1,1,2,1,1,1
+Farming simulation,band 1,105,15,3,4,2,13.3,3.7,37.9,1,0,2,2,14,3,2,2
+Farming simulation,band 2,105,6,0,21.5,3,50.0,18.8,81.2,1,0,3,3,6,3,3,3
+Farming simulation,2025,105,12,1,7.5,3,25.0,8.9,53.2,1,0,3,3,12,3,3,3
+Farming simulation,2026,105,9,2,4,2,22.2,6.3,54.7,1,0,2,2,8,3,2,2
+First-person psychological horror,Full,287,26,6,9.0,7,26.9,13.7,46.1,3,1,5,6,26,8,4,7
+First-person psychological horror,Drop largest,287,25,6,9,6,24.0,11.5,43.4,2,0,4,5,25,7,4,6
+First-person psychological horror,Narrow,287,24,6,8.5,6,25.0,12.0,44.9,2,0,4,5,24,7,4,6
+First-person psychological horror,AI recorded,287,5,2,1,0,0.0,-0.0,43.4,0,0,0,0,5,0,0,0
+First-person psychological horror,No disclosure recorded,287,21,4,12,7,33.3,17.2,54.6,3,1,5,6,21,8,4,7
+First-person psychological horror,Same publisher name,287,21,6,8,6,28.6,13.8,50.0,2,1,4,5,21,6,4,6
+First-person psychological horror,Early access,287,1,0,3,0,0.0,0.0,79.3,0,0,0,0,1,0,0,0
+First-person psychological horror,Full launch,287,25,6,9,7,28.0,14.3,47.6,3,1,5,6,25,8,4,7
+First-person psychological horror,English majority,287,10,0,18.0,3,30.0,10.8,60.3,1,1,2,3,10,4,2,3
+First-person psychological horror,quarter 2025Q1,287,4,1,24.5,2,50.0,15.0,85.0,1,0,2,2,4,2,1,2
+First-person psychological horror,quarter 2025Q2,287,3,0,15,0,0.0,0.0,56.2,0,0,0,0,3,1,0,0
+First-person psychological horror,quarter 2025Q3,287,4,0,52.0,3,75.0,30.1,95.4,1,1,2,2,4,3,1,3
+First-person psychological horror,quarter 2025Q4,287,4,0,7.5,1,25.0,4.6,69.9,0,0,0,1,4,1,1,1
+First-person psychological horror,quarter 2026Q1,287,4,1,6.0,0,0.0,0.0,49.0,0,0,0,0,4,0,0,0
+First-person psychological horror,quarter 2026Q2,287,4,2,0.5,0,0.0,0.0,49.0,0,0,0,0,4,0,0,0
+First-person psychological horror,quarter 2026Q3,287,3,2,0,1,33.3,6.1,79.2,1,0,1,1,3,1,1,1
+First-person psychological horror,band 1,287,23,5,9,6,26.1,12.5,46.5,2,1,4,5,23,7,4,6
+First-person psychological horror,band 2,287,2,1,5.5,0,0.0,0.0,65.8,0,0,0,0,2,0,0,0
+First-person psychological horror,band 3,287,1,0,426,1,100.0,20.7,100.0,1,0,1,1,1,1,1,1
+First-person psychological horror,2025,287,15,1,15,6,40.0,19.8,64.3,2,1,4,5,15,7,3,6
+First-person psychological horror,2026,287,11,5,1,1,9.1,1.6,37.7,1,0,1,1,11,1,1,1
+Idle and incremental,Full,280,26,1,11.0,10,38.5,22.4,57.5,5,0,9,9,24,9,5,10
+Idle and incremental,Drop largest,280,25,1,7,9,36.0,20.2,55.5,4,0,8,8,23,8,5,9
+Idle and incremental,Narrow,280,23,0,17,10,43.5,25.6,63.2,5,0,9,9,21,9,5,10
+Idle and incremental,AI recorded,280,8,1,2.5,2,25.0,7.1,59.1,1,0,2,2,7,2,2,2
+Idle and incremental,No disclosure recorded,280,18,0,20.5,8,44.4,24.6,66.3,4,0,7,7,17,7,5,8
+Idle and incremental,Same publisher name,280,18,0,6.0,5,27.8,12.5,50.9,2,0,4,5,16,4,4,5
+Idle and incremental,Early access,280,2,0,12.0,0,0.0,0.0,65.8,0,0,0,0,1,0,0,0
+Idle and incremental,Full launch,280,24,1,11.0,10,41.7,24.5,61.2,5,0,9,9,23,9,5,10
+Idle and incremental,English majority,280,14,0,6.0,5,35.7,16.3,61.2,3,0,4,4,14,5,3,5
+Idle and incremental,quarter 2025Q1,280,4,0,22.5,2,50.0,15.0,85.0,1,0,2,1,4,2,1,2
+Idle and incremental,quarter 2025Q2,280,4,0,93.5,3,75.0,30.1,95.4,2,0,3,3,4,3,1,3
+Idle and incremental,quarter 2025Q3,280,4,1,1.5,0,0.0,0.0,49.0,0,0,0,0,4,0,0,0
+Idle and incremental,quarter 2025Q4,280,3,0,5,0,0.0,0.0,56.2,0,0,0,0,3,0,0,0
+Idle and incremental,quarter 2026Q1,280,4,0,5.0,1,25.0,4.6,69.9,0,0,1,1,4,1,1,1
+Idle and incremental,quarter 2026Q2,280,4,0,193.0,3,75.0,30.1,95.4,2,0,2,3,4,3,1,3
+Idle and incremental,quarter 2026Q3,280,3,0,17,1,33.3,6.1,79.2,0,0,1,1,1,0,1,1
+Idle and incremental,band 1,280,25,1,15,10,40.0,23.4,59.3,5,0,9,9,23,9,5,10
+Idle and incremental,band 2,280,1,0,1,0,0.0,0.0,79.3,0,0,0,0,1,0,0,0
+Idle and incremental,2025,280,15,1,5,5,33.3,15.2,58.3,3,0,5,4,15,5,2,5
+Idle and incremental,2026,280,11,0,17,5,45.5,21.3,72.0,2,0,4,5,9,4,3,5
+Online co-op horror,Full,188,25,4,10,8,32.0,17.2,51.6,3,0,4,7,25,9,6,8
+Online co-op horror,Drop largest,188,24,4,8.5,7,29.2,14.9,49.2,2,0,4,6,24,8,5,7
+Online co-op horror,Narrow,188,22,4,8.5,8,36.4,19.7,57.0,3,0,4,7,22,9,6,8
+Online co-op horror,AI recorded,188,7,3,1,1,14.3,2.6,51.3,1,0,1,1,7,1,1,1
+Online co-op horror,No disclosure recorded,188,18,1,18.5,7,38.9,20.3,61.4,2,0,3,6,18,8,5,7
+Online co-op horror,Same publisher name,188,22,4,8.5,6,27.3,13.2,48.2,2,0,4,5,22,7,5,6
+Online co-op horror,Early access,188,16,2,9.0,6,37.5,18.5,61.4,1,0,3,5,16,6,5,6
+Online co-op horror,Full launch,188,9,2,10,2,22.2,6.3,54.7,2,0,1,2,9,3,2,2
+Online co-op horror,English majority,188,12,0,16.5,5,41.7,19.3,68.0,2,0,2,4,12,5,4,5
+Online co-op horror,quarter 2025Q1,188,4,0,9.0,1,25.0,4.6,69.9,0,0,0,1,4,1,1,1
+Online co-op horror,quarter 2025Q2,188,4,1,24.0,1,25.0,4.6,69.9,1,0,1,1,4,2,1,1
+Online co-op horror,quarter 2025Q3,188,3,0,55,2,66.7,20.8,93.9,0,0,1,1,3,2,1,2
+Online co-op horror,quarter 2025Q4,188,4,1,2.5,1,25.0,4.6,69.9,0,0,1,1,4,1,1,1
+Online co-op horror,quarter 2026Q1,188,3,1,1,0,0.0,0.0,56.2,0,0,0,0,3,0,0,0
+Online co-op horror,quarter 2026Q2,188,4,0,31.5,2,50.0,15.0,85.0,1,0,1,2,4,2,1,2
+Online co-op horror,quarter 2026Q3,188,3,1,16,1,33.3,6.1,79.2,1,0,0,1,3,1,1,1
+Online co-op horror,band 1,188,21,3,10,6,28.6,13.8,50.0,3,0,3,5,21,7,4,6
+Online co-op horror,band 2,188,3,0,70,2,66.7,20.8,93.9,0,0,1,2,3,2,2,2
+Online co-op horror,band 3,188,1,1,0,0,0.0,0.0,79.3,0,0,0,0,1,0,0,0
+Online co-op horror,2025,188,15,2,12,5,33.3,15.2,58.3,1,0,3,4,15,6,4,5
+Online co-op horror,2026,188,10,2,8.5,3,30.0,10.8,60.3,2,0,1,3,10,3,2,3
+Open-world survival crafting,Full,66,25,5,5,8,32.0,17.2,51.6,5,1,3,8,25,8,7,8
+Open-world survival crafting,Drop largest,66,24,5,4.0,7,29.2,14.9,49.2,4,0,2,7,24,7,6,7
+Open-world survival crafting,Narrow,66,21,5,3,6,28.6,13.8,50.0,3,0,1,6,21,6,5,6
+Open-world survival crafting,AI recorded,66,7,1,3,1,14.3,2.6,51.3,1,0,0,1,7,1,1,1
+Open-world survival crafting,No disclosure recorded,66,18,4,7.5,7,38.9,20.3,61.4,4,1,3,7,18,7,7,7
+Open-world survival crafting,Same publisher name,66,21,4,3,6,28.6,13.8,50.0,4,0,1,6,21,6,5,6
+Open-world survival crafting,Early access,66,17,2,7,6,35.3,17.3,58.7,4,0,1,6,17,6,5,6
+Open-world survival crafting,Full launch,66,8,3,2.0,2,25.0,7.1,59.1,1,1,2,2,8,2,2,2
+Open-world survival crafting,English majority,66,12,0,5.0,2,16.7,4.7,44.8,0,0,1,2,12,2,2,2
+Open-world survival crafting,quarter 2025Q1,66,3,0,8,1,33.3,6.1,79.2,1,0,1,1,3,1,1,1
+Open-world survival crafting,quarter 2025Q2,66,3,1,3,1,33.3,6.1,79.2,0,0,1,1,3,1,1,1
+Open-world survival crafting,quarter 2025Q3,66,4,0,94.5,2,50.0,15.0,85.0,2,0,0,2,4,2,1,2
+Open-world survival crafting,quarter 2025Q4,66,3,1,2,1,33.3,6.1,79.2,1,1,1,1,3,1,1,1
+Open-world survival crafting,quarter 2026Q1,66,4,1,2.0,1,25.0,4.6,69.9,0,0,0,1,4,1,1,1
+Open-world survival crafting,quarter 2026Q2,66,4,1,3.0,1,25.0,4.6,69.9,0,0,0,1,4,1,1,1
+Open-world survival crafting,quarter 2026Q3,66,4,1,3.0,1,25.0,4.6,69.9,1,0,0,1,4,1,1,1
+Open-world survival crafting,band 1,66,8,2,1.0,0,0.0,0.0,32.4,0,0,0,0,8,0,0,0
+Open-world survival crafting,band 2,66,15,3,7,6,40.0,19.8,64.3,3,1,2,6,15,6,6,6
+Open-world survival crafting,band 3,66,2,0,321.0,2,100.0,34.2,100.0,2,0,1,2,2,2,2,2
+Open-world survival crafting,2025,66,13,2,8,5,38.5,17.7,64.5,4,1,3,5,13,5,4,5
+Open-world survival crafting,2026,66,12,3,2.0,3,25.0,8.9,53.2,1,0,0,3,12,3,3,3
+Precision platforming,Full,208,27,4,3,2,7.4,2.1,23.4,0,0,2,2,26,1,2,2
+Precision platforming,Drop largest,208,26,4,2.5,1,3.8,0.7,18.9,0,0,1,1,25,0,1,1
+Precision platforming,Narrow,208,18,3,3.0,0,0.0,0.0,17.6,0,0,0,0,18,0,0,0
+Precision platforming,AI recorded,208,3,1,2,0,0.0,0.0,56.2,0,0,0,0,3,0,0,0
+Precision platforming,No disclosure recorded,208,24,3,3.0,2,8.3,2.3,25.8,0,0,2,2,23,1,2,2
+Precision platforming,Same publisher name,208,23,3,3,1,4.3,0.8,21.0,0,0,1,1,23,1,1,1
+Precision platforming,Early access,208,2,1,1.0,0,0.0,0.0,65.8,0,0,0,0,2,0,0,0
+Precision platforming,Full launch,208,25,3,3,2,8.0,2.2,25.0,0,0,2,2,24,1,2,2
+Precision platforming,English majority,208,19,0,5,2,10.5,2.9,31.4,0,0,2,2,18,1,2,2
+Precision platforming,quarter 2025Q1,208,4,0,16.0,0,0.0,0.0,49.0,0,0,0,0,4,0,0,0
+Precision platforming,quarter 2025Q2,208,3,0,7,0,0.0,0.0,56.2,0,0,0,0,3,0,0,0
+Precision platforming,quarter 2025Q3,208,4,0,2.0,1,25.0,4.6,69.9,0,0,1,1,4,1,1,1
+Precision platforming,quarter 2025Q4,208,4,2,0.5,0,0.0,0.0,49.0,0,0,0,0,4,0,0,0
+Precision platforming,quarter 2026Q1,208,4,1,1.5,0,0.0,0.0,49.0,0,0,0,0,4,0,0,0
+Precision platforming,quarter 2026Q2,208,4,0,3.5,0,0.0,0.0,49.0,0,0,0,0,4,0,0,0
+Precision platforming,quarter 2026Q3,208,4,1,2.5,1,25.0,4.6,69.9,0,0,1,1,3,0,1,1
+Precision platforming,band 1,208,21,4,2,0,0.0,0.0,15.5,0,0,0,0,21,0,0,0
+Precision platforming,band 2,208,6,0,13.5,2,33.3,9.7,70.0,0,0,2,2,5,1,2,2
+Precision platforming,2025,208,15,2,5,1,6.7,1.2,29.8,0,0,1,1,15,1,1,1
+Precision platforming,2026,208,12,2,2.5,1,8.3,1.5,35.4,0,0,1,1,11,0,1,1
+Roguelike deckbuilding,Full,338,24,4,3.5,4,16.7,6.7,35.9,1,1,4,4,24,4,4,4
+Roguelike deckbuilding,Drop largest,338,23,4,3,3,13.0,4.5,32.1,0,0,3,3,23,3,3,3
+Roguelike deckbuilding,Narrow,338,21,4,4,4,19.0,7.7,40.0,1,1,4,4,21,4,4,4
+Roguelike deckbuilding,AI recorded,338,12,3,1.0,2,16.7,4.7,44.8,0,0,2,2,12,2,2,2
+Roguelike deckbuilding,No disclosure recorded,338,12,1,8.5,2,16.7,4.7,44.8,1,1,2,2,12,2,2,2
+Roguelike deckbuilding,Same publisher name,338,18,4,2.0,2,11.1,3.1,32.8,0,0,2,2,18,2,2,2
+Roguelike deckbuilding,Early access,338,10,2,2.0,2,20.0,5.7,51.0,0,0,2,2,10,2,2,2
+Roguelike deckbuilding,Full launch,338,14,2,4.5,2,14.3,4.0,39.9,1,1,2,2,14,2,2,2
+Roguelike deckbuilding,English majority,338,13,0,5,2,15.4,4.3,42.2,1,1,2,2,13,2,2,2
+Roguelike deckbuilding,quarter 2025Q1,338,4,0,9.0,1,25.0,4.6,69.9,0,0,1,1,4,1,1,1
+Roguelike deckbuilding,quarter 2025Q2,338,3,1,13,1,33.3,6.1,79.2,1,1,1,1,3,1,1,1
+Roguelike deckbuilding,quarter 2025Q3,338,4,0,3.5,0,0.0,0.0,49.0,0,0,0,0,4,0,0,0
+Roguelike deckbuilding,quarter 2025Q4,338,3,0,15,1,33.3,6.1,79.2,0,0,1,1,3,1,1,1
+Roguelike deckbuilding,quarter 2026Q1,338,3,0,5,1,33.3,6.1,79.2,0,0,1,1,3,1,1,1
+Roguelike deckbuilding,quarter 2026Q2,338,4,1,2.0,0,0.0,0.0,49.0,0,0,0,0,4,0,0,0
+Roguelike deckbuilding,quarter 2026Q3,338,3,2,0,0,0.0,0.0,56.2,0,0,0,0,3,0,0,0
+Roguelike deckbuilding,band 1,338,15,3,2,0,0.0,-0.0,20.4,0,0,0,0,15,0,0,0
+Roguelike deckbuilding,band 2,338,8,1,8.5,3,37.5,13.7,69.4,0,0,3,3,8,3,3,3
+Roguelike deckbuilding,band 3,338,1,0,1290,1,100.0,20.7,100.0,1,1,1,1,1,1,1,1
+Roguelike deckbuilding,2025,338,14,1,8.5,3,21.4,7.6,47.6,1,1,3,3,14,3,3,3
+Roguelike deckbuilding,2026,338,10,3,2.5,1,10.0,1.8,40.4,0,0,1,1,10,1,1,1
+Tower defense,Full,292,27,9,2,2,7.4,2.1,23.4,2,1,1,2,27,2,2,2
+Tower defense,Drop largest,292,26,9,2.0,1,3.8,0.7,18.9,1,0,1,1,26,1,1,1
+Tower defense,Narrow,292,24,8,2.0,1,4.2,0.7,20.2,1,0,1,1,24,1,1,1
+Tower defense,AI recorded,292,8,3,1.0,1,12.5,2.2,47.1,1,0,1,1,8,1,1,1
+Tower defense,No disclosure recorded,292,19,6,4,1,5.3,0.9,24.6,1,1,0,1,19,1,1,1
+Tower defense,Same publisher name,292,17,7,1,0,0.0,0.0,18.4,0,0,0,0,17,0,0,0
+Tower defense,Early access,292,8,3,1.5,0,0.0,0.0,32.4,0,0,0,0,8,0,0,0
+Tower defense,Full launch,292,19,6,3,2,10.5,2.9,31.4,2,1,1,2,19,2,2,2
+Tower defense,English majority,292,12,0,5.0,1,8.3,1.5,35.4,1,1,0,1,12,1,1,1
+Tower defense,quarter 2025Q1,292,4,0,6.0,1,25.0,4.6,69.9,1,0,1,1,4,1,1,1
+Tower defense,quarter 2025Q2,292,3,1,2,0,0.0,0.0,56.2,0,0,0,0,3,0,0,0
+Tower defense,quarter 2025Q3,292,4,1,2.5,0,0.0,0.0,49.0,0,0,0,0,4,0,0,0
+Tower defense,quarter 2025Q4,292,4,1,1.0,0,0.0,0.0,49.0,0,0,0,0,4,0,0,0
+Tower defense,quarter 2026Q1,292,4,1,9.5,1,25.0,4.6,69.9,1,1,0,1,4,1,1,1
+Tower defense,quarter 2026Q2,292,4,3,0.0,0,0.0,0.0,49.0,0,0,0,0,4,0,0,0
+Tower defense,quarter 2026Q3,292,4,2,1.5,0,0.0,0.0,49.0,0,0,0,0,4,0,0,0
+Tower defense,band 1,292,21,6,2,0,0.0,0.0,15.5,0,0,0,0,21,0,0,0
+Tower defense,band 2,292,6,3,6.5,2,33.3,9.7,70.0,2,1,1,2,6,2,2,2
+Tower defense,2025,292,15,3,2,1,6.7,1.2,29.8,1,0,1,1,15,1,1,1
+Tower defense,2026,292,12,6,1.5,1,8.3,1.5,35.4,1,1,0,1,12,1,1,1
+All sampled titles,Full,2233,292,54,5.0,72,24.7,20.1,29.9,30,8,53,67,288,73,7,71
+All sampled titles,Drop largest,2233,291,54,5,71,24.4,19.8,29.6,29,7,52,66,287,72,7,70
+All sampled titles,Narrow,2233,241,46,5,60,24.9,19.9,30.7,23,4,44,55,239,62,7,60
+All sampled titles,AI recorded,2233,79,24,1,9,11.4,6.1,20.3,4,0,8,9,77,10,5,9
+All sampled titles,No disclosure recorded,2233,213,30,8,63,29.6,23.9,36.0,26,8,45,58,211,63,7,62
+All sampled titles,Same publisher name,2233,220,46,3.0,42,19.1,14.4,24.8,13,2,30,38,217,42,7,42
+All sampled titles,Early access,2233,95,20,5,27,28.4,20.3,38.2,8,2,16,25,94,28,7,27
+All sampled titles,Full launch,2233,197,34,5,45,22.8,17.5,29.2,22,6,37,42,194,45,7,44
+All sampled titles,English majority,2233,156,0,9.5,41,26.3,20.0,33.7,14,5,31,37,155,42,7,41
+All sampled titles,quarter 2025Q1,2233,40,5,8.0,10,25.0,14.2,40.2,6,1,9,9,40,10,1,10
+All sampled titles,quarter 2025Q2,2233,42,6,15.0,15,35.7,23.0,50.8,6,2,14,15,42,17,1,15
+All sampled titles,quarter 2025Q3,2233,43,5,4,12,27.9,16.7,42.7,5,2,7,10,43,12,1,12
+All sampled titles,quarter 2025Q4,2233,41,6,4,7,17.1,8.5,31.3,2,2,6,6,41,7,1,7
+All sampled titles,quarter 2026Q1,2233,40,6,6.0,11,27.5,16.1,42.8,5,1,6,11,40,12,1,11
+All sampled titles,quarter 2026Q2,2233,45,11,3,9,20.0,10.9,33.8,3,0,5,8,45,9,1,9
+All sampled titles,quarter 2026Q3,2233,41,15,3,8,19.5,10.2,34.0,3,0,6,8,37,6,1,8
+All sampled titles,band 1,2233,212,44,4.0,37,17.5,12.9,23.1,14,2,28,34,209,39,7,36
+All sampled titles,band 2,2233,73,9,11,29,39.7,29.3,51.2,12,5,20,27,72,28,7,29
+All sampled titles,band 3,2233,7,1,226,6,85.7,48.7,97.4,4,1,5,6,7,6,5,6
+All sampled titles,2025,2233,166,22,7.0,44,26.5,20.4,33.7,19,7,36,40,166,46,4,43
+All sampled titles,2026,2233,126,32,3.0,28,22.2,15.8,30.2,11,1,17,27,122,27,3,28

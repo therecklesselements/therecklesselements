@@ -1,0 +1,27 @@
+# Evidence and sampling notes
+
+[Findings](<Gameplay findings.md>) · Filterable review evidence · [All eleven games](games.csv)
+
+## Market eligibility
+
+This is a case study of successful launches, not a representative sample of the genre. Seven games were the retained Western chart entries from the [previous 298-release analysis](<../2026-12-21-Coop-Horror/Co-op horror findings.md>). Two additional chart performers previously omitted from the frame were R.E.P.O. and The Outlast Trials. Review data for Emissary Zero accompany its developer's [six-month report of more than 150,000 sales](https://www.reddit.com/r/gamedev/comments/1nzejdb/how_i_made_a_horror_game_that_accidentally_sold/). Phasmophobia falls outside the original release years. [Kinetic Games reported over 25 million Early Access copies](https://kineticgames.co.uk/news/announcing-kinetic-publishing). Both unit figures are worldwide claims and cannot be attributed solely to the five markets. Content Warning had a [free opening day before its paid sales milestone](https://www.pcgamer.com/games/horror/content-warning-has-hit-1-million-copies-sold-which-hopefully-means-well-get-some-more-old-world-locations-soon/).
+
+The previous [launch database](../2026-12-21-Coop-Horror/launches.csv) and audit supply the US ranks and counts of weeks in at least one of the US, UK, Canada, Australia and New Zealand. Weeks partially overlapping the first 60 days count. Valve ranks all game revenue including DLC and in-game purchases. It does not disclose title profits. A Steam review marked English cannot be assigned to a particular country. English labels occasionally include other languages. Current storefronts document advertised mechanics and can differ from past builds.
+
+## Time and purchase filters
+
+For each title I queried [IUserReviewsService](https://partner.steamgames.com/doc/webapi/IUserReviewsService) using English, Steam purchase type 0, recent order and default off-topic handling. Dates are UTC. The two nonoverlapping periods are days 1–60 from Steam release including Early Access, and 22 September through 20 December 2026, the last 90 complete days at collection. The Outlast Trials uses May 18, 2023. Phasmophobia uses September 18, 2020. For each game and period, one all-votes query returned total counts and recommendations. All ten pre-existing launch totals reproduced. Those summaries include reviews as currently scored and may include later edits, refunds and self-reported free copies. Dates denote initial posting, not date of purchase.
+
+I split each period into six equal blocks of 10 or 15 days. I retrieved up to 100 most recent entries per vote in each block. This gives negative reviews a voice even on very highly rated titles and limits domination by a single launch-day spike. Reviewers within the sampled blocks skew toward the end of each block on high-volume games. The text sample removes blank entries, duplicates by review ID, copies marked received free and edits after that period. A vote changed or did not match the requested filter for one R.E.P.O. record. Collection resumed with a rule excluding inconsistent records. No game or period was dropped.
+
+- Total reviews covered by Valve summaries were 257,226 at launch plus 19,456 recent. These are counts across games and dates, not unique buyers.
+- The text sample of 14,253 included 8,741 launch and 5,512 recent comments. They were screened automatically. I did not manually read every one.
+- Twelve keyword families located potential examples, yielding 2,882 comments with at least one match. [Per-game counts](screen-counts.csv) and comment flags provide the screening trail. These are search aids. A keyword can be ambiguous or missing, and a negative recommendation may contain praise.
+- I read selected passages and examined surrounding context as needed. The [94 paraphrased observations](observations.csv) are deliberately illustrative and include contrary cases. One passage per linked review. Vote refers to the game overall. Reading refers to what a particular passage conveyed. These are single-analyst interpretations.
+- To check the targeted search I also examined a seeded draw of 88 reviews without requiring a keyword match. Python 3.12 seed 21122026, two comments per title, period and vote. Comments had at least 120 characters including 60 Latin letters. I inspected passages from all 88. Thirty-one of those are among the 94 cited observations. This checks for overlooked examples but does not estimate player preferences quantitatively. It is not an independent replication because some passages overlap. The selection is deliberately balanced by vote and cannot be used to calculate satisfaction.
+- One additional screen matched explicit AI-related terms in recent negative Demonologist comments as a check for an alternative explanation. The pattern and resulting counts are in context check and context flags. A term match does not prove an allegation or establish a buyer's motive.
+
+## Reconciliation
+
+I used the Studio’s saved data, PowerShell, curl, Python 3.12, public Steam services and developer materials. Additional spending was zero. No production files were touched. The 94 selected Steam review permalinks returned both the corresponding review ID and matching text at verification time. Review pages can be edited or removed later. The links are for verifying public posts. The saved research has no separate player profiles or complete customer text.
+

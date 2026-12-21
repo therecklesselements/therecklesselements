@@ -1,0 +1,26 @@
+{
+  "description": {
+    "linked production": "\\b(production (lines?|chains?|networks?)|supply chains?|assembly lines?|logistics|logistical|conveyors?|factories|factory)\\b",
+    "build": "\\b(build|building|construct|constructing|design|create)\\b",
+    "efficiency": "\\b(optimi[sz]\\w*|efficien\\w*|throughput|bottlenecks?)\\b",
+    "growth": "\\b(grow|expand|scale|expanding|expansion|growing)\\b",
+    "upgrades": "\\b(upgrad\\w*|unlock\\w*|research\\w*)\\b",
+    "transport": "\\b(transport\\w*|shipments?|deliver\\w*|rout(?:e|es|ing)|trains?|trucks?|cargo|shipping|rail\\w*)\\b",
+    "active exploration": "\\b(explor\\w*|adventure|discover\\w*)\\b",
+    "resource extraction": "\\b(gather\\w*|mining|mine|extract\\w*|harvest\\w*|collect\\w*)\\b",
+    "management": "\\b(manage\\w*|managing|tycoon|business|empire)\\b",
+    "cozy": "\\b(c[oz]zy|cosy|chill|relax\\w*|peaceful|calm\\w*)\\b",
+    "puzzles": "\\b(puzzles?|puzzler|logic|logical)\\b",
+    "idle": "\\b(idle|idler|incremental|clicker|desktop|taskbar)\\b"
+  },
+  "review": {
+    "technical trouble": "\\b(bugs?|buggy|crash\\w*|glitch\\w*|broken|freezes?|soft.?lock\\w*)\\b",
+    "interface or controls": "\\b(ui|ux|interface|controls?|hotkeys?|tooltips?|menus?|keybind\\w*)\\b",
+    "waiting or repetition": "\\b(wait\\w*|repet\\w*|tedious|tedium|grind\\w*|boring|chores?|monoton\\w*)\\b",
+    "progression": "\\b(progress\\w*|upgrad\\w*|unlock\\w*|research\\w*)\\b",
+    "learning": "\\b(learn\\w*|tutorial\\w*|explain\\w*|confus\\w*|understand\\w*)\\b",
+    "automation": "\\b(automat\\w*|manual\\w*)\\b",
+    "planning": "\\b(optimi[sz]\\w*|efficien\\w*|throughput|bottleneck\\w*|layout\\w*|logistics|routing)\\b",
+    "positive feelings": "\\b(relax\\w*|satisf\\w*|addict\\w*|rewarding|chill|cozy|cosy)\\b"
+  }
+}
