@@ -1,0 +1,17 @@
+topic,group,matched_longer,mentions_longer,expected_from_shorter,pct_longer,pct_shorter_standardized
+late game,all,3467,190,88.44,5.48,2.55
+late game,without shapez 2,1780,126,76.38,7.08,4.29
+late game,US chart,2659,135,54.49,5.08,2.05
+late game,multiple chart weeks,2425,97,33.59,4.0,1.39
+rates and limits,all,3467,129,88.9,3.72,2.56
+rates and limits,without shapez 2,1780,72,51.82,4.04,2.91
+rates and limits,US chart,2659,105,70.6,3.95,2.66
+rates and limits,multiple chart weeks,2425,90,56.98,3.71,2.35
+optimization,all,3467,299,255.06,8.62,7.36
+optimization,without shapez 2,1780,164,134.25,9.21,7.54
+optimization,US chart,2659,230,188.79,8.65,7.1
+optimization,multiple chart weeks,2425,208,177.64,8.58,7.33
+bulk editing,all,3467,103,84.6,2.97,2.44
+bulk editing,without shapez 2,1780,8,10.41,0.45,0.58
+bulk editing,US chart,2659,98,80.48,3.69,3.03
+bulk editing,multiple chart weeks,2425,97,78.32,4.0,3.23

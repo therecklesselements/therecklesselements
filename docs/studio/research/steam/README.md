@@ -4,6 +4,7 @@ RECKLESS ELEMENTS · Research archive · 21 December 2026
 
 ## Current comparisons
 
+- [Mechanics in commercially successful single-player automation games](2026-12-21-Automation-Mechanics/Findings.md) — nine games, two review windows and [49 source-linked observations](2026-12-21-Automation-Mechanics/Evidence.md).
 - [Single-player automation and logistics](2026-12-21-Automation/Findings.md) — launch reach, buyer satisfaction and 24 source-linked observations across 17 games. [Game-level data](2026-12-21-Automation/windows.csv) and [methods](2026-12-21-Automation/Method.md).
 - [Markets beyond co-op horror](<2026-12-21-Alternatives/Market options.md>) — [32 categories](2026-12-21-Alternatives/Comparisons.md) and [buyer feedback](<2026-12-21-Alternatives/Buyer feedback.md>).
 - [Western validation](2026-12-21-Validation/Findings.md) — five-category analysis, [sales evidence](<2026-12-21-Validation/Sales evidence.md>) and [methods](2026-12-21-Validation/Methods.md).

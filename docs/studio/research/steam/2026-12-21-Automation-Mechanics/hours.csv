@@ -1,0 +1,41 @@
+term,title,under20,under20matches,atleast20,atleast20matches,under20pct,atleast20pct
+late game,Plan B: Terraform,544,23,112,9,4.23,8.04
+late game,Nova Lands,395,28,239,41,7.09,17.15
+late game,Beer Factory,280,4,26,0,1.43,0.0
+late game,Laysara: Summit Kingdom,312,6,56,6,1.92,10.71
+late game,shapez 2,3963,21,1688,64,0.53,3.79
+late game,Recycling Center Simulator,410,12,133,7,2.93,5.26
+late game,Parcel Simulator,608,19,482,34,3.12,7.05
+late game,Star Birds,1503,15,76,3,1.0,3.95
+late game,MineMogul,2004,54,662,30,2.69,4.53
+late game,All,10019,182,3474,194,1.82,5.58
+rates and limits,Plan B: Terraform,544,10,112,5,1.84,4.46
+rates and limits,Nova Lands,395,12,239,18,3.04,7.53
+rates and limits,Beer Factory,280,0,26,0,0.0,0.0
+rates and limits,Laysara: Summit Kingdom,312,9,56,3,2.88,5.36
+rates and limits,shapez 2,3963,76,1688,58,1.92,3.44
+rates and limits,Recycling Center Simulator,410,1,133,0,0.24,0.0
+rates and limits,Parcel Simulator,608,13,482,16,2.14,3.32
+rates and limits,Star Birds,1503,19,76,6,1.26,7.89
+rates and limits,MineMogul,2004,40,662,27,2.0,4.08
+rates and limits,All,10019,180,3474,133,1.8,3.83
+optimization,Plan B: Terraform,544,31,112,6,5.7,5.36
+optimization,Nova Lands,395,15,239,23,3.8,9.62
+optimization,Beer Factory,280,3,26,0,1.07,0.0
+optimization,Laysara: Summit Kingdom,312,32,56,12,10.26,21.43
+optimization,shapez 2,3963,218,1688,136,5.5,8.06
+optimization,Recycling Center Simulator,410,10,133,4,2.44,3.01
+optimization,Parcel Simulator,608,48,482,47,7.89,9.75
+optimization,Star Birds,1503,48,76,5,3.19,6.58
+optimization,MineMogul,2004,125,662,68,6.24,10.27
+optimization,All,10019,530,3474,301,5.29,8.66
+bulk editing,Plan B: Terraform,544,12,112,1,2.21,0.89
+bulk editing,Nova Lands,395,4,239,2,1.01,0.84
+bulk editing,Beer Factory,280,1,26,0,0.36,0.0
+bulk editing,Laysara: Summit Kingdom,312,1,56,1,0.32,1.79
+bulk editing,shapez 2,3963,138,1688,95,3.48,5.63
+bulk editing,Recycling Center Simulator,410,0,133,0,0.0,0.0
+bulk editing,Parcel Simulator,608,3,482,3,0.49,0.62
+bulk editing,Star Birds,1503,1,76,1,0.07,1.32
+bulk editing,MineMogul,2004,7,662,1,0.35,0.15
+bulk editing,All,10019,167,3474,104,1.67,2.99

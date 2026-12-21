@@ -1,0 +1,19 @@
+title,app,period,launch,top100_weeks,US,reviews,positive,usable,hours20,unknown_hours,free,blank,edited later
+Plan B: Terraform,1894430,launch,2023-02-15,1,0,570,529,545,83,0,2,1,22
+Nova Lands,1501610,launch,2023-06-22,1,1,465,433,450,154,0,0,3,12
+Beer Factory,1782570,launch,2024-01-10,1,0,301,152,270,21,0,2,1,28
+Laysara: Summit Kingdom,1823950,launch,2024-04-10,1,0,320,273,312,44,0,0,1,7
+shapez 2,2162800,launch,2024-08-15,4,1,4645,4583,4424,1105,0,11,10,200
+Recycling Center Simulator,2928520,launch,2024-10-02,1,0,307,263,294,45,0,2,1,10
+Parcel Simulator,2424010,launch,2025-06-20,1,0,764,709,725,276,0,4,1,34
+Star Birds,2719750,launch,2025-09-10,2,1,1118,1027,1069,34,0,3,0,46
+MineMogul,3846120,launch,2025-12-04,2,1,1680,1618,1590,292,0,6,3,81
+Plan B: Terraform,1894430,later,2023-02-15,1,0,123,116,111,29,0,4,0,8
+Nova Lands,1501610,later,2023-06-22,1,1,188,172,184,85,0,0,1,3
+Beer Factory,1782570,later,2024-01-10,1,0,39,10,36,5,0,1,0,2
+Laysara: Summit Kingdom,1823950,later,2024-04-10,1,0,57,44,56,12,0,0,0,1
+shapez 2,2162800,later,2024-08-15,4,1,1301,1262,1227,583,0,3,6,65
+Recycling Center Simulator,2928520,later,2024-10-02,1,0,263,223,249,88,0,3,1,10
+Parcel Simulator,2424010,later,2025-06-20,1,0,379,351,365,206,0,1,2,11
+Star Birds,2719750,later,2025-09-10,2,1,520,475,510,42,0,3,1,6
+MineMogul,3846120,later,2025-12-04,2,1,1116,1075,1076,370,0,7,5,28

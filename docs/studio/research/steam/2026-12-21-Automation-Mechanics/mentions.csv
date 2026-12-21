@@ -1,0 +1,226 @@
+cut,topic,n,mentions,games,pct
+all,bulk editing,13493,271,8,2.01
+all,undo and rebuild,13493,267,9,1.98
+all,rates and limits,13493,313,8,2.32
+all,optimization,13493,831,9,6.16
+all,transport,13493,1398,9,10.36
+all,transfer logic,13493,265,7,1.96
+all,automating work,13493,525,9,3.89
+all,capacity and storage,13493,236,9,1.75
+all,progression,13493,1124,9,8.33
+all,flexible play,13493,160,9,1.19
+all,late game,13493,376,9,2.79
+all,speed control,13493,76,8,0.56
+all,teaching,13493,364,9,2.7
+all,visible change,13493,223,9,1.65
+all,stuck or blocked,13493,193,9,1.43
+days1-60,bulk editing,9679,216,8,2.23
+days1-60,undo and rebuild,9679,197,9,2.04
+days1-60,rates and limits,9679,222,7,2.29
+days1-60,optimization,9679,607,9,6.27
+days1-60,transport,9679,1022,9,10.56
+days1-60,transfer logic,9679,184,7,1.9
+days1-60,automating work,9679,372,9,3.84
+days1-60,capacity and storage,9679,165,9,1.7
+days1-60,progression,9679,847,9,8.75
+days1-60,flexible play,9679,116,9,1.2
+days1-60,late game,9679,260,9,2.69
+days1-60,speed control,9679,58,7,0.6
+days1-60,teaching,9679,277,9,2.86
+days1-60,visible change,9679,161,9,1.66
+days1-60,stuck or blocked,9679,137,9,1.42
+days61-180,bulk editing,3814,55,6,1.44
+days61-180,undo and rebuild,3814,70,8,1.84
+days61-180,rates and limits,3814,91,8,2.39
+days61-180,optimization,3814,224,9,5.87
+days61-180,transport,3814,376,8,9.86
+days61-180,transfer logic,3814,81,7,2.12
+days61-180,automating work,3814,153,9,4.01
+days61-180,capacity and storage,3814,71,9,1.86
+days61-180,progression,3814,277,9,7.26
+days61-180,flexible play,3814,44,6,1.15
+days61-180,late game,3814,116,9,3.04
+days61-180,speed control,3814,18,7,0.47
+days61-180,teaching,3814,87,9,2.28
+days61-180,visible change,3814,62,8,1.63
+days61-180,stuck or blocked,3814,56,7,1.47
+20h+,bulk editing,3474,104,7,2.99
+20h+,undo and rebuild,3474,80,7,2.3
+20h+,rates and limits,3474,133,7,3.83
+20h+,optimization,3474,301,8,8.66
+20h+,transport,3474,442,9,12.72
+20h+,transfer logic,3474,99,6,2.85
+20h+,automating work,3474,209,9,6.02
+20h+,capacity and storage,3474,94,7,2.71
+20h+,progression,3474,330,9,9.5
+20h+,flexible play,3474,45,7,1.3
+20h+,late game,3474,194,8,5.58
+20h+,speed control,3474,36,8,1.04
+20h+,teaching,3474,78,9,2.25
+20h+,visible change,3474,73,6,2.1
+20h+,stuck or blocked,3474,61,8,1.76
+US chart,bulk editing,10530,249,4,2.36
+US chart,undo and rebuild,10530,193,4,1.83
+US chart,rates and limits,10530,256,4,2.43
+US chart,optimization,10530,638,4,6.06
+US chart,transport,10530,974,4,9.25
+US chart,transfer logic,10530,224,4,2.13
+US chart,automating work,10530,191,4,1.81
+US chart,capacity and storage,10530,93,4,0.88
+US chart,progression,10530,800,4,7.6
+US chart,flexible play,10530,128,4,1.22
+US chart,late game,10530,256,4,2.43
+US chart,speed control,10530,46,4,0.44
+US chart,teaching,10530,258,4,2.45
+US chart,visible change,10530,103,4,0.98
+US chart,stuck or blocked,10530,127,4,1.21
+outside US chart,bulk editing,2963,22,4,0.74
+outside US chart,undo and rebuild,2963,74,5,2.5
+outside US chart,rates and limits,2963,57,4,1.92
+outside US chart,optimization,2963,193,5,6.51
+outside US chart,transport,2963,424,5,14.31
+outside US chart,transfer logic,2963,41,3,1.38
+outside US chart,automating work,2963,334,5,11.27
+outside US chart,capacity and storage,2963,143,5,4.83
+outside US chart,progression,2963,324,5,10.93
+outside US chart,flexible play,2963,32,5,1.08
+outside US chart,late game,2963,120,5,4.05
+outside US chart,speed control,2963,30,4,1.01
+outside US chart,teaching,2963,106,5,3.58
+outside US chart,visible change,2963,120,5,4.05
+outside US chart,stuck or blocked,2963,66,5,2.23
+Plan B: Terraform,bulk editing,656,13,1,1.98
+Plan B: Terraform,undo and rebuild,656,30,1,4.57
+Plan B: Terraform,rates and limits,656,15,1,2.29
+Plan B: Terraform,optimization,656,37,1,5.64
+Plan B: Terraform,transport,656,103,1,15.7
+Plan B: Terraform,transfer logic,656,6,1,0.91
+Plan B: Terraform,automating work,656,12,1,1.83
+Plan B: Terraform,capacity and storage,656,13,1,1.98
+Plan B: Terraform,progression,656,41,1,6.25
+Plan B: Terraform,flexible play,656,6,1,0.91
+Plan B: Terraform,late game,656,32,1,4.88
+Plan B: Terraform,speed control,656,7,1,1.07
+Plan B: Terraform,teaching,656,24,1,3.66
+Plan B: Terraform,visible change,656,82,1,12.5
+Plan B: Terraform,stuck or blocked,656,6,1,0.91
+Nova Lands,bulk editing,634,6,1,0.95
+Nova Lands,undo and rebuild,634,15,1,2.37
+Nova Lands,rates and limits,634,30,1,4.73
+Nova Lands,optimization,634,38,1,5.99
+Nova Lands,transport,634,23,1,3.63
+Nova Lands,transfer logic,634,2,1,0.32
+Nova Lands,automating work,634,50,1,7.89
+Nova Lands,capacity and storage,634,18,1,2.84
+Nova Lands,progression,634,91,1,14.35
+Nova Lands,flexible play,634,2,1,0.32
+Nova Lands,late game,634,69,1,10.88
+Nova Lands,speed control,634,4,1,0.63
+Nova Lands,teaching,634,15,1,2.37
+Nova Lands,visible change,634,5,1,0.79
+Nova Lands,stuck or blocked,634,10,1,1.58
+Beer Factory,bulk editing,306,1,1,0.33
+Beer Factory,undo and rebuild,306,1,1,0.33
+Beer Factory,rates and limits,306,0,0,0.0
+Beer Factory,optimization,306,3,1,0.98
+Beer Factory,transport,306,88,1,28.76
+Beer Factory,transfer logic,306,0,0,0.0
+Beer Factory,automating work,306,46,1,15.03
+Beer Factory,capacity and storage,306,14,1,4.58
+Beer Factory,progression,306,16,1,5.23
+Beer Factory,flexible play,306,2,1,0.65
+Beer Factory,late game,306,4,1,1.31
+Beer Factory,speed control,306,0,0,0.0
+Beer Factory,teaching,306,12,1,3.92
+Beer Factory,visible change,306,1,1,0.33
+Beer Factory,stuck or blocked,306,22,1,7.19
+Laysara: Summit Kingdom,bulk editing,368,2,1,0.54
+Laysara: Summit Kingdom,undo and rebuild,368,24,1,6.52
+Laysara: Summit Kingdom,rates and limits,368,12,1,3.26
+Laysara: Summit Kingdom,optimization,368,44,1,11.96
+Laysara: Summit Kingdom,transport,368,5,1,1.36
+Laysara: Summit Kingdom,transfer logic,368,0,0,0.0
+Laysara: Summit Kingdom,automating work,368,17,1,4.62
+Laysara: Summit Kingdom,capacity and storage,368,6,1,1.63
+Laysara: Summit Kingdom,progression,368,27,1,7.34
+Laysara: Summit Kingdom,flexible play,368,11,1,2.99
+Laysara: Summit Kingdom,late game,368,12,1,3.26
+Laysara: Summit Kingdom,speed control,368,18,1,4.89
+Laysara: Summit Kingdom,teaching,368,44,1,11.96
+Laysara: Summit Kingdom,visible change,368,9,1,2.45
+Laysara: Summit Kingdom,stuck or blocked,368,5,1,1.36
+shapez 2,bulk editing,5651,233,1,4.12
+shapez 2,undo and rebuild,5651,108,1,1.91
+shapez 2,rates and limits,5651,134,1,2.37
+shapez 2,optimization,5651,354,1,6.26
+shapez 2,transport,5651,446,1,7.89
+shapez 2,transfer logic,5651,93,1,1.65
+shapez 2,automating work,5651,68,1,1.2
+shapez 2,capacity and storage,5651,34,1,0.6
+shapez 2,progression,5651,385,1,6.81
+shapez 2,flexible play,5651,79,1,1.4
+shapez 2,late game,5651,85,1,1.5
+shapez 2,speed control,5651,13,1,0.23
+shapez 2,teaching,5651,169,1,2.99
+shapez 2,visible change,5651,44,1,0.78
+shapez 2,stuck or blocked,5651,19,1,0.34
+Recycling Center Simulator,bulk editing,543,0,0,0.0
+Recycling Center Simulator,undo and rebuild,543,3,1,0.55
+Recycling Center Simulator,rates and limits,543,1,1,0.18
+Recycling Center Simulator,optimization,543,14,1,2.58
+Recycling Center Simulator,transport,543,41,1,7.55
+Recycling Center Simulator,transfer logic,543,22,1,4.05
+Recycling Center Simulator,automating work,543,59,1,10.87
+Recycling Center Simulator,capacity and storage,543,16,1,2.95
+Recycling Center Simulator,progression,543,86,1,15.84
+Recycling Center Simulator,flexible play,543,2,1,0.37
+Recycling Center Simulator,late game,543,19,1,3.5
+Recycling Center Simulator,speed control,543,1,1,0.18
+Recycling Center Simulator,teaching,543,11,1,2.03
+Recycling Center Simulator,visible change,543,3,1,0.55
+Recycling Center Simulator,stuck or blocked,543,3,1,0.55
+Parcel Simulator,bulk editing,1090,6,1,0.55
+Parcel Simulator,undo and rebuild,1090,16,1,1.47
+Parcel Simulator,rates and limits,1090,29,1,2.66
+Parcel Simulator,optimization,1090,95,1,8.72
+Parcel Simulator,transport,1090,187,1,17.16
+Parcel Simulator,transfer logic,1090,13,1,1.19
+Parcel Simulator,automating work,1090,200,1,18.35
+Parcel Simulator,capacity and storage,1090,94,1,8.62
+Parcel Simulator,progression,1090,154,1,14.13
+Parcel Simulator,flexible play,1090,11,1,1.01
+Parcel Simulator,late game,1090,53,1,4.86
+Parcel Simulator,speed control,1090,4,1,0.37
+Parcel Simulator,teaching,1090,15,1,1.38
+Parcel Simulator,visible change,1090,25,1,2.29
+Parcel Simulator,stuck or blocked,1090,30,1,2.75
+Star Birds,bulk editing,1579,2,1,0.13
+Star Birds,undo and rebuild,1579,14,1,0.89
+Star Birds,rates and limits,1579,25,1,1.58
+Star Birds,optimization,1579,53,1,3.36
+Star Birds,transport,1579,103,1,6.52
+Star Birds,transfer logic,1579,25,1,1.58
+Star Birds,automating work,1579,14,1,0.89
+Star Birds,capacity and storage,1579,3,1,0.19
+Star Birds,progression,1579,82,1,5.19
+Star Birds,flexible play,1579,19,1,1.2
+Star Birds,late game,1579,18,1,1.14
+Star Birds,speed control,1579,9,1,0.57
+Star Birds,teaching,1579,47,1,2.98
+Star Birds,visible change,1579,6,1,0.38
+Star Birds,stuck or blocked,1579,21,1,1.33
+MineMogul,bulk editing,2666,8,1,0.3
+MineMogul,undo and rebuild,2666,56,1,2.1
+MineMogul,rates and limits,2666,67,1,2.51
+MineMogul,optimization,2666,193,1,7.24
+MineMogul,transport,2666,402,1,15.08
+MineMogul,transfer logic,2666,104,1,3.9
+MineMogul,automating work,2666,59,1,2.21
+MineMogul,capacity and storage,2666,38,1,1.43
+MineMogul,progression,2666,242,1,9.08
+MineMogul,flexible play,2666,28,1,1.05
+MineMogul,late game,2666,84,1,3.15
+MineMogul,speed control,2666,20,1,0.75
+MineMogul,teaching,2666,27,1,1.01
+MineMogul,visible change,2666,48,1,1.8
+MineMogul,stuck or blocked,2666,77,1,2.89

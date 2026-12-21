@@ -1,0 +1,17 @@
+{
+  "bulk editing": "\\b(blueprints?|copy(?:ing)? (?:and |& |a |entire )?(?:past\\w+|buildings?|sections?|layouts?|groups?|designs?|machines?|factories|lines?)|copy.?past\\w*|mass (?:delete|delet\\w+|build\\w*|mov\\w*)|mult[iy].?select\\w*|select multiple|box select\\w*)\\b",
+  "undo and rebuild": "\\b(undo\\w*|redo\\w*|rebuild\\w*|rearrang\\w+|rework(?:ing)? (?:my|the|a) (?:factory|line|setup|layout)|demolish\\w*|reposition\\w*|dismantl\\w*|move (?:machines?|buildings?|objects?|items?)|deconstruct\\w*)\\b",
+  "rates and limits": "\\b(bottle.?necks?|throughput|input.?output|output.?input|production (?:rates?|stats?|speed|graphs?|statistics|numbers)|per (?:minute|second)|ratios?|efficiency|resource (?:flow|consumption)|production (?:and|vs) consumption)\\b",
+  "optimization": "\\b(optimi[sz](?:e|es|ed|ing|ation)|min.?max\\w*|efficient(?:ly)?|inefficient\\w*|layouts?)\\b",
+  "transport": "\\b(convey[oe]rs?|belts?|trucks?|trains?|drones?|railroads?|railways?|fork.?lifts?|pipes?|shipping|routes?|routing|depots?)\\b",
+  "transfer logic": "\\b(splitters?|mergers?|overflow|prioriti[sz]\\w*|balancers?|filters?|sorters?|smart (?:belts?|splitters?)|round.?robin|load.?balanc\\w+|logic gates?|signals?|wires?|wiring|circuits?)\\b",
+  "automating work": "\\b(automat(?:e|ed|es|ing|ic|ically)|manual(?:ly)?|by hand|workers?|robots?|employees?|helpers?)\\b",
+  "capacity and storage": "\\b(storages?|warehouses?|inventor(?:y|ies)|buffers?|capacity|containers?|stockpiles?)\\b",
+  "progression": "\\b(unlock\\w*|upgrad\\w*|tech(?:nology)? tree|research\\w*|skill tree|progression)\\b",
+  "flexible play": "\\b(sand.?box|free.?play|creative mode|endless mode|infinite mode|custom (?:mode|game|difficulty)|difficulty (?:settings?|options?)|multiple solutions|different solutions|at (?:my|your|their|one.s) own pace)\\b",
+  "late game": "\\b(late.?game|end.?game|post.?game|replayab\\w*|after (?:finishing|beating|completing)|run out of (?:stuff|content|things))\\b",
+  "speed control": "\\b(fast.?forward\\w*|speed (?:up|control\\w*|settings?|options?|buttons?|multiplier)|time (?:speed|control\\w*|acceleration)|pause[ds]?|pausing|[2345]x speed)\\b",
+  "teaching": "\\b(tutorial\\w*|tool.?tips?|learning curve|explain\\w*|guide[sd]?|instructions?|on.?boarding|teach\\w*)\\b",
+  "visible change": "\\b(terraform\\w*|watch\\w* (?:it|your|my|things|the|everything)|see(?:ing)? (?:your|my|the) (?:factory|planet|city|world|base)|sense of (?:progress\\w*|accomplishment))\\b",
+  "stuck or blocked": "\\b(stuck|jamm\\w*|clog\\w*|back(?:ed|ing) up|bottleneck\\w*|blockages?|gridlock\\w*|deadlock\\w*)\\b"
+}
