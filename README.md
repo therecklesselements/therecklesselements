@@ -7,7 +7,13 @@ THE RECKLESS ELEMENTS is a solo-led studio founded by J. A. Wood, developing ori
 ## Active Game Development
 
 ### FATDOG
-An original game in active Unity development and the studio’s current commercial game-production focus.
+An original game in active Unity development. FATDOG retains the studio’s main production slot through creator-accepted Beta readiness.
+
+### Gulf to Bay Bait and Tackle Simulator
+In development and early production.
+
+### Project Seraphin Machina
+In development and early production. An original science-fiction and survival-action IP supported by worldbuilding, campaign design and visual development.
 
 ## Completed Publication
 
@@ -18,9 +24,6 @@ A completed 35-page digital publication introducing a surreal fantasy exploratio
 
 ### THE RECKLESS
 The studio's flagship dark-fantasy IP, developed through narrative, characters, Monstra, visual worldbuilding, cartography, publications and interactive design.
-
-### PROJECT SERAPHIN MACHINA
-An original science-fiction and survival-action IP in interactive development, supported by worldbuilding, campaign design and visual development.
 
 ## Development Practice
 
