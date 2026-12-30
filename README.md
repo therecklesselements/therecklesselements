@@ -39,6 +39,14 @@ This GitHub is the studio’s home for selected development work. Documentation,
 
 Beyond its publicly presented work, THE RECKLESS ELEMENTS maintains a private development slate of additional original game and entertainment concepts. Projects are advanced selectively based on feasibility, creative value and production readiness.
 
+### Studio-wide tool and asset catalog policy
+
+Every RECKLESS ELEMENTS project uses the Studio Workshop tool catalog and approved asset catalogs for planning, production, and review. Start each task with the latest verified Studio Workshop release and current catalog editions. Check the official release or approved Studio source when version freshness matters. Studio Workshop 2026-12-29 Plus is the verified asset catalog baseline at the time of this update. Use a newer verified edition as soon as it is available.
+
+Make full use of the approved capabilities relevant to the task, including source retrieval, native engine tools, design and asset discovery, automation, and verification. For game design, art, gameplay, animation, audio, UI, production tools, and asset purchases, search the current Workshop catalog, the project's existing assets, and authorized local and shared libraries before choosing a tool, creating a replacement, or recommending a purchase. Verify access, licensing, and the exact edition separately from a catalog listing.
+
+Use the newest verified tool version compatible with the project's runbook and pinned dependencies. Treat any change to a project pin as a controlled upgrade under that project's approval and verification rules. Follow project permissions, privacy, and spending limits and the Studio production order.
+
 ## Founder
 
 **J. A. Wood — Founder & Creative Director**
