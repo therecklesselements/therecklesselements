@@ -13,6 +13,8 @@ Use the [Master Studio Workshop Engine](WORKSHOP_ENGINE.md) for the request pref
 - Use [AIARE](../engineering/aiare/README.md) when a functional requirement needs evidence. Use [LEGO-to-Chisel v2.0](../engineering/aiare/RECKLESS_ELEMENTS_LEGO_TO_CHISEL_PRODUCTION_DOCTRINE_v2.0.md) to select and adapt a compatible foundation.
 - For a game task, open its own current instructions, milestone, decisions and runbook. Confirm the active branch and checkpoint with the project lead.
 
+The [studio-wide tool and asset catalog policy](https://github.com/therecklesselements/therecklesselements/blob/main/README.md#studio-wide-tool-and-asset-catalog-policy) applies to every project. Consult it during Workshop preflight and use the latest verified versions and relevant capabilities within the owning project's controls.
+
 ## How work moves
 
 The creator's latest explicit decision governs. Apply approved studio doctrine within its scope and the game's own controls within theirs. A conflict affecting canon, scope, rights or acceptance goes to the creator. Keep proposals and historical examples labelled until a decision settles them.
