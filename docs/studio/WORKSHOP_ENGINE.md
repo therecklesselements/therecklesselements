@@ -2,6 +2,10 @@
 
 The studio uses its existing hardware, software, subscriptions and authorized free resources to develop and release original games at zero additional spend. J. A. Wood retains creative, spending, milestone and release authority. FATDOG holds the only active production slot through creator-accepted Beta readiness. Gulf to Bay, Aerigul and BURNZA follow in that order.
 
+## What HYPEROP means
+
+When the creator says **“make this HYPEROP,”** apply the complete Studio method and account for the full Studio toolkit within the receiving project's rules. [Read the Studio-wide HYPEROP directive](https://github.com/therecklesselements/therecklesselements/blob/main/README.md#quick-start-for-development-chats).
+
 ## Request handling
 
 Every Studio request or material redirection starts with **RECKLESS ELEMENTS WORKSHOP PREFLIGHT**. The lead gives five fields before using tools, issuing commands, making edits or delegating.
