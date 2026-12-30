@@ -2,6 +2,10 @@
 
 **Independent creative studio for original games and worlds.**
 
+> **Latest Studio Workshop release: 2026-12-29 Plus**
+>
+> **Every RECKLESS ELEMENTS STUDIO project must use the latest verified Studio Workshop release and asset catalogs, and the latest verified versions of all Studio tools it uses.** Follow each project’s version pins, permissions, and approved upgrade process. [Studio-wide tooling policy](#studio-wide-tool-and-asset-catalog-policy)
+
 THE RECKLESS ELEMENTS is a solo-led studio founded by J. A. Wood, developing original games and entertainment IP through narrative design, worldbuilding, visual development and publications.
 
 ## Active Game Development
