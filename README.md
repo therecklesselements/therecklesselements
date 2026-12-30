@@ -61,7 +61,7 @@ Run this from the Studio workspace root. From another project folder, resolve th
 node "Studio operations/Tooling/studio-tools.cjs" assets-catalog "describe the task or asset you need"
 ```
 
-The launcher reads the installed Workshop profile at `$CODEX_HOME/studio-workshop-assets/locations.json` (normally `~/.codex/studio-workshop-assets/locations.json`). Its `catalog` setting gives the full local path to the extracted `Catalog` folder and follows verified upgrades.
+The launcher reads the installed Workshop profile at `$CODEX_HOME/studio-workshop-assets/locations.json` (normally `~/.codex/studio-workshop-assets/locations.json`). The parent folder of its `database` setting is the full local path to the active `Catalog` folder. The installer updates that path when you upgrade.
 
 ## Founder
 
