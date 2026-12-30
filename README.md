@@ -51,6 +51,18 @@ Make full use of the approved capabilities relevant to the task, including sourc
 
 Use the newest verified tool version compatible with the project's runbook and pinned dependencies. Treat any change to a project pin as a controlled upgrade under that project's approval and verification rules. Follow project permissions, privacy, and spending limits and the Studio production order.
 
+#### Quick start for development chats
+
+Use the latest verified Studio Workshop Brother Edition across design, art, gameplay, animation, audio, UI, and production. Search the catalog before choosing a tool, creating a replacement, or buying an asset. Use the relevant workflows, publisher guides, exact files, and recorded checks. Verify access, licensing, and compatibility, then record what you reused and verified at the project checkpoint. Follow the project's existing pins and permissions.
+
+Run this from the Studio workspace root. From another project folder, resolve the launcher path against the registered Studio workspace root.
+
+```powershell
+node "Studio operations/Tooling/studio-tools.cjs" assets-catalog "describe the task or asset you need"
+```
+
+The launcher reads the installed Workshop profile at `$CODEX_HOME/studio-workshop-assets/locations.json` (normally `~/.codex/studio-workshop-assets/locations.json`). Its `catalog` setting gives the full local path to the extracted `Catalog` folder and follows verified upgrades.
+
 ## Founder
 
 **J. A. Wood — Founder & Creative Director**
