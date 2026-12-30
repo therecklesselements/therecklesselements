@@ -53,6 +53,12 @@ Use the newest verified tool version compatible with the project's runbook and p
 
 #### Quick start for development chats
 
+**What HYPEROP means**
+
+When the creator says **“make this HYPEROP,”** that one word invokes the complete RECKLESS ELEMENTS Studio development method for the receiving project. Follow the workflow as set out in the Studio resources, from defining the intended experience and retrieving evidence through planning, implementation, verification, and handoff.
+
+Account for the full Studio toolkit, including every available tool, skill, asset catalog, approved source, and proven workflow. Put each capability that can improve the result to work. If a capability is inapplicable or blocked, make that decision explicit during preflight or at the normal checkpoint. Apply the receiving project's version pins, permissions, model rules, production gates, and approval requirements throughout.
+
 Use the latest verified Studio Workshop Brother Edition across design, art, gameplay, animation, audio, UI, and production. Search the catalog before choosing a tool, creating a replacement, or buying an asset. Use the relevant workflows, publisher guides, exact files, and recorded checks. Verify access, licensing, and compatibility, then record what you reused and verified at the project checkpoint. Follow the project's existing pins and permissions.
 
 Run this from the Studio workspace root. From another project folder, resolve the launcher path against the registered Studio workspace root.
